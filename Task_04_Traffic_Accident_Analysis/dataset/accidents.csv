@@ -1,0 +1,1501 @@
+Accident_ID,Date,Time,City,Weather,Road_Condition,Vehicle_Type,Accident_Severity,Location
+1,2025-03-29,19:46,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+2,2025-12-16,11:40,Hyderabad,Foggy,Dry,Two-Wheeler,Minor,Ring Road
+3,2025-12-01,20:55,Mumbai,Clear,Dry,Two-Wheeler,Serious,Sea Link Exit
+4,2025-11-22,18:57,Delhi,Rainy,Wet,Car,Serious,School Zone
+5,2025-05-21,03:42,Delhi,Cloudy,Dry,Bus,Serious,Central Circle
+6,2025-04-28,23:22,Bengaluru,Clear,Dry,Bus,Minor,Tech Park Junction
+7,2025-10-22,19:35,Delhi,Cloudy,Dry,Car,Serious,Flyover
+8,2025-01-08,19:25,Mumbai,Foggy,Dry,Two-Wheeler,Minor,Market Area
+9,2025-11-24,04:37,Mumbai,Clear,Under Construction,Two-Wheeler,Serious,Station Road
+10,2025-08-09,11:48,Hyderabad,Clear,Dry,Bus,Minor,Ring Road
+11,2025-08-19,10:22,Delhi,Rainy,Potholed,Car,Minor,Ring Road
+12,2025-06-10,21:30,Delhi,Cloudy,Dry,Bus,Minor,Central Circle
+13,2025-12-24,17:02,Hyderabad,Clear,Dry,Two-Wheeler,Serious,Bus Station
+14,2025-10-01,19:44,Bengaluru,Clear,Dry,Two-Wheeler,Serious,Bus Station
+15,2025-01-20,11:29,Mumbai,Rainy,Wet,Auto,Minor,Western Highway
+16,2025-07-11,08:27,Hyderabad,Clear,Dry,Two-Wheeler,Fatal,Market Area
+17,2025-11-10,15:31,Mumbai,Rainy,Wet,Two-Wheeler,Serious,Sea Link Exit
+18,2025-01-28,02:12,Bengaluru,Clear,Dry,Car,Minor,Outer Ring Road
+19,2025-09-26,19:35,Bengaluru,Rainy,Wet,Car,Serious,Bus Station
+20,2025-03-31,17:44,Mumbai,Cloudy,Dry,Auto,Minor,Western Highway
+21,2025-07-04,19:20,Bengaluru,Rainy,Potholed,Auto,Minor,Tech Park Junction
+22,2025-11-19,09:07,Bengaluru,Rainy,Potholed,Bus,Minor,Outer Ring Road
+23,2025-06-29,22:23,Delhi,Rainy,Wet,Two-Wheeler,Fatal,Central Circle
+24,2025-01-14,20:11,Bengaluru,Foggy,Potholed,Car,Serious,Flyover
+25,2025-01-08,19:22,Mumbai,Cloudy,Dry,Truck,Minor,Station Road
+26,2025-09-26,07:37,Delhi,Clear,Dry,Car,Minor,Ring Road
+27,2025-12-06,12:06,Delhi,Rainy,Wet,Auto,Minor,Ring Road
+28,2025-04-17,01:44,Delhi,Clear,Dry,Car,Serious,Central Circle
+29,2025-12-08,05:13,Hyderabad,Cloudy,Dry,Two-Wheeler,Fatal,Ring Road
+30,2025-06-15,18:53,Delhi,Rainy,Potholed,Car,Minor,Flyover
+31,2025-01-22,18:43,Bengaluru,Clear,Dry,Car,Minor,Tech Park Junction
+32,2025-07-13,22:16,Mumbai,Clear,Potholed,Two-Wheeler,Serious,Western Highway
+33,2025-12-22,09:33,Bengaluru,Clear,Under Construction,Two-Wheeler,Minor,Outer Ring Road
+34,2025-04-02,10:06,Mumbai,Rainy,Wet,Car,Minor,Western Highway
+35,2025-12-17,12:05,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+36,2025-08-26,06:57,Hyderabad,Clear,Under Construction,Two-Wheeler,Minor,Market Area
+37,2025-05-25,04:48,Delhi,Cloudy,Under Construction,Car,Minor,Central Circle
+38,2025-09-11,12:09,Delhi,Rainy,Wet,Bus,Serious,Flyover
+39,2025-05-27,08:16,Mumbai,Clear,Dry,Car,Minor,Sea Link Exit
+40,2025-02-01,17:11,Delhi,Clear,Dry,Auto,Minor,Flyover
+41,2025-11-14,11:23,Mumbai,Cloudy,Dry,Auto,Serious,Western Highway
+42,2025-05-17,19:17,Mumbai,Rainy,Wet,Car,Serious,Western Highway
+43,2025-07-26,18:19,Bengaluru,Rainy,Wet,Two-Wheeler,Minor,Bus Station
+44,2025-09-29,09:31,Delhi,Clear,Dry,Bus,Minor,Central Circle
+45,2025-01-31,19:11,Delhi,Clear,Dry,Two-Wheeler,Minor,Central Circle
+46,2025-09-21,19:52,Delhi,Clear,Dry,Truck,Minor,Central Circle
+47,2025-05-14,10:43,Bengaluru,Rainy,Wet,Car,Minor,Bus Station
+48,2025-07-18,09:45,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+49,2025-06-16,18:10,Mumbai,Clear,Dry,Car,Minor,Station Road
+50,2025-10-11,05:42,Hyderabad,Rainy,Wet,Car,Minor,Ring Road
+51,2025-03-10,07:50,Delhi,Cloudy,Dry,Auto,Serious,Central Circle
+52,2025-02-09,00:10,Delhi,Rainy,Wet,Two-Wheeler,Minor,Flyover
+53,2025-05-30,19:45,Delhi,Clear,Dry,Auto,Minor,Central Circle
+54,2025-02-13,17:21,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+55,2025-03-30,18:47,Hyderabad,Clear,Dry,Bus,Serious,Bus Station
+56,2025-08-28,19:28,Delhi,Clear,Dry,Auto,Minor,Flyover
+57,2025-10-26,12:48,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Outer Ring Road
+58,2025-09-11,16:08,Mumbai,Clear,Dry,Two-Wheeler,Minor,Market Area
+59,2025-04-26,05:23,Hyderabad,Rainy,Potholed,Truck,Minor,Market Area
+60,2025-10-25,04:16,Mumbai,Cloudy,Dry,Truck,Fatal,Sea Link Exit
+61,2025-05-29,17:14,Mumbai,Cloudy,Dry,Two-Wheeler,Serious,Western Highway
+62,2025-03-08,12:18,Mumbai,Clear,Dry,Car,Minor,Western Highway
+63,2025-10-04,16:22,Mumbai,Clear,Dry,Truck,Minor,Western Highway
+64,2025-07-08,19:07,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+65,2025-05-16,17:42,Mumbai,Clear,Dry,Car,Minor,Station Road
+66,2025-08-30,15:33,Mumbai,Clear,Dry,Car,Minor,Western Highway
+67,2025-09-22,15:49,Hyderabad,Clear,Dry,Two-Wheeler,Serious,Market Area
+68,2025-03-23,09:42,Bengaluru,Rainy,Wet,Truck,Serious,Tech Park Junction
+69,2025-02-12,01:08,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+70,2025-07-08,11:04,Mumbai,Cloudy,Potholed,Auto,Minor,Market Area
+71,2025-01-19,07:25,Hyderabad,Clear,Dry,Car,Minor,Tech Park Junction
+72,2025-08-22,10:28,Delhi,Clear,Dry,Car,Minor,School Zone
+73,2025-06-10,20:14,Bengaluru,Clear,Dry,Car,Minor,Outer Ring Road
+74,2025-03-20,08:46,Hyderabad,Clear,Dry,Two-Wheeler,Serious,Ring Road
+75,2025-08-07,02:34,Hyderabad,Clear,Dry,Truck,Serious,Market Area
+76,2025-05-18,08:44,Hyderabad,Cloudy,Dry,Car,Minor,Market Area
+77,2025-05-22,09:06,Delhi,Clear,Dry,Bus,Minor,Ring Road
+78,2025-03-20,17:48,Bengaluru,Clear,Dry,Car,Minor,Flyover
+79,2025-09-04,15:12,Mumbai,Rainy,Potholed,Two-Wheeler,Serious,Station Road
+80,2025-11-26,19:26,Mumbai,Clear,Dry,Two-Wheeler,Minor,Sea Link Exit
+81,2025-08-14,17:26,Delhi,Rainy,Wet,Bus,Minor,Central Circle
+82,2025-03-28,10:49,Delhi,Clear,Dry,Two-Wheeler,Minor,Central Circle
+83,2025-11-01,19:16,Hyderabad,Foggy,Dry,Car,Minor,Ring Road
+84,2025-02-14,06:14,Hyderabad,Clear,Dry,Car,Minor,Bus Station
+85,2025-04-16,00:20,Mumbai,Clear,Dry,Car,Minor,Station Road
+86,2025-01-13,03:21,Delhi,Rainy,Wet,Car,Serious,Ring Road
+87,2025-11-06,18:10,Delhi,Cloudy,Dry,Car,Serious,Ring Road
+88,2025-01-17,12:10,Delhi,Clear,Dry,Auto,Minor,Central Circle
+89,2025-07-19,05:13,Delhi,Rainy,Wet,Two-Wheeler,Minor,School Zone
+90,2025-03-11,13:28,Mumbai,Clear,Dry,Car,Serious,Market Area
+91,2025-03-19,05:20,Mumbai,Clear,Dry,Two-Wheeler,Minor,Sea Link Exit
+92,2025-08-10,18:23,Hyderabad,Clear,Dry,Truck,Minor,Bus Station
+93,2025-10-21,11:43,Bengaluru,Rainy,Wet,Car,Minor,Bus Station
+94,2025-01-07,10:14,Delhi,Clear,Dry,Car,Minor,Ring Road
+95,2025-02-27,09:54,Mumbai,Rainy,Potholed,Truck,Serious,Station Road
+96,2025-04-15,17:45,Hyderabad,Clear,Dry,Car,Minor,Ring Road
+97,2025-12-11,10:10,Delhi,Cloudy,Dry,Two-Wheeler,Minor,Ring Road
+98,2025-01-22,03:18,Delhi,Foggy,Dry,Car,Minor,Central Circle
+99,2025-03-07,04:11,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+100,2025-05-28,22:16,Hyderabad,Clear,Dry,Truck,Minor,Bus Station
+101,2025-04-29,20:21,Bengaluru,Clear,Dry,Bus,Serious,Flyover
+102,2025-01-18,18:07,Delhi,Cloudy,Dry,Bus,Serious,Ring Road
+103,2025-07-17,08:00,Delhi,Clear,Dry,Truck,Serious,Flyover
+104,2025-08-10,22:26,Delhi,Clear,Dry,Truck,Minor,Central Circle
+105,2025-03-06,19:42,Bengaluru,Clear,Dry,Car,Minor,Tech Park Junction
+106,2025-09-09,18:18,Bengaluru,Foggy,Dry,Two-Wheeler,Serious,Tech Park Junction
+107,2025-01-21,11:51,Delhi,Clear,Potholed,Two-Wheeler,Minor,Ring Road
+108,2025-09-24,08:22,Mumbai,Clear,Dry,Auto,Minor,Western Highway
+109,2025-04-05,03:54,Mumbai,Cloudy,Dry,Auto,Fatal,Western Highway
+110,2025-03-23,20:14,Delhi,Clear,Dry,Bus,Minor,Ring Road
+111,2025-03-13,12:32,Delhi,Foggy,Dry,Two-Wheeler,Minor,Ring Road
+112,2025-11-14,07:45,Hyderabad,Clear,Dry,Two-Wheeler,Serious,Bus Station
+113,2025-07-03,09:03,Hyderabad,Clear,Dry,Truck,Minor,Ring Road
+114,2025-09-09,16:55,Bengaluru,Cloudy,Dry,Two-Wheeler,Minor,Tech Park Junction
+115,2025-03-16,06:21,Bengaluru,Rainy,Potholed,Car,Minor,Outer Ring Road
+116,2025-01-21,20:29,Bengaluru,Rainy,Wet,Two-Wheeler,Fatal,Tech Park Junction
+117,2025-01-14,19:37,Mumbai,Clear,Dry,Two-Wheeler,Minor,Station Road
+118,2025-06-10,18:38,Delhi,Clear,Dry,Car,Serious,Ring Road
+119,2025-04-30,11:01,Delhi,Clear,Dry,Auto,Minor,Central Circle
+120,2025-10-08,17:52,Mumbai,Clear,Dry,Bus,Minor,Station Road
+121,2025-10-15,16:37,Hyderabad,Clear,Dry,Car,Minor,Tech Park Junction
+122,2025-04-24,17:59,Bengaluru,Clear,Dry,Car,Minor,Outer Ring Road
+123,2025-06-08,03:28,Hyderabad,Clear,Dry,Auto,Minor,Market Area
+124,2025-05-20,10:36,Delhi,Clear,Dry,Car,Minor,Ring Road
+125,2025-09-04,01:26,Delhi,Clear,Under Construction,Car,Serious,Ring Road
+126,2025-08-18,13:53,Delhi,Clear,Dry,Car,Minor,Central Circle
+127,2025-08-26,09:49,Mumbai,Cloudy,Dry,Two-Wheeler,Serious,Western Highway
+128,2025-01-21,05:54,Delhi,Rainy,Potholed,Two-Wheeler,Serious,Ring Road
+129,2025-05-04,03:30,Hyderabad,Clear,Dry,Truck,Minor,Tech Park Junction
+130,2025-12-19,16:47,Delhi,Rainy,Wet,Car,Minor,Ring Road
+131,2025-05-05,06:21,Hyderabad,Foggy,Dry,Two-Wheeler,Minor,Ring Road
+132,2025-03-05,21:27,Delhi,Clear,Potholed,Two-Wheeler,Minor,Flyover
+133,2025-03-14,16:45,Delhi,Clear,Dry,Auto,Minor,Ring Road
+134,2025-01-10,09:04,Hyderabad,Clear,Dry,Car,Minor,Tech Park Junction
+135,2025-10-12,17:42,Hyderabad,Clear,Under Construction,Car,Minor,Bus Station
+136,2025-01-02,00:00,Delhi,Rainy,Wet,Two-Wheeler,Minor,School Zone
+137,2025-08-06,22:34,Hyderabad,Cloudy,Under Construction,Auto,Fatal,Market Area
+138,2025-05-26,13:28,Hyderabad,Clear,Potholed,Truck,Minor,Ring Road
+139,2025-02-04,19:28,Mumbai,Rainy,Potholed,Car,Minor,Station Road
+140,2025-11-19,03:29,Bengaluru,Clear,Dry,Two-Wheeler,Serious,Outer Ring Road
+141,2025-09-28,13:29,Delhi,Rainy,Wet,Car,Minor,Central Circle
+142,2025-10-27,13:24,Mumbai,Rainy,Wet,Truck,Minor,Western Highway
+143,2025-12-08,21:27,Bengaluru,Clear,Dry,Bus,Minor,Tech Park Junction
+144,2025-11-29,16:34,Mumbai,Clear,Dry,Auto,Serious,Western Highway
+145,2025-09-13,12:45,Mumbai,Rainy,Potholed,Car,Minor,Western Highway
+146,2025-07-14,08:33,Mumbai,Cloudy,Dry,Two-Wheeler,Minor,Western Highway
+147,2025-09-12,09:38,Mumbai,Clear,Dry,Car,Minor,Market Area
+148,2025-06-13,14:50,Mumbai,Clear,Dry,Truck,Serious,Western Highway
+149,2025-03-08,11:59,Delhi,Clear,Dry,Two-Wheeler,Fatal,Central Circle
+150,2025-05-21,00:06,Hyderabad,Rainy,Wet,Two-Wheeler,Serious,Bus Station
+151,2025-06-20,19:42,Delhi,Rainy,Wet,Bus,Minor,Ring Road
+152,2025-01-17,20:13,Hyderabad,Foggy,Potholed,Car,Minor,Market Area
+153,2025-11-06,05:11,Mumbai,Rainy,Wet,Truck,Serious,Sea Link Exit
+154,2025-11-28,15:47,Hyderabad,Cloudy,Dry,Two-Wheeler,Serious,Ring Road
+155,2025-06-03,03:04,Delhi,Foggy,Dry,Two-Wheeler,Fatal,Central Circle
+156,2025-07-01,18:50,Delhi,Clear,Dry,Two-Wheeler,Serious,Flyover
+157,2025-11-03,08:46,Mumbai,Rainy,Potholed,Car,Minor,Sea Link Exit
+158,2025-06-16,17:59,Hyderabad,Clear,Potholed,Bus,Serious,Tech Park Junction
+159,2025-09-09,18:40,Hyderabad,Clear,Dry,Car,Serious,Bus Station
+160,2025-07-08,19:52,Delhi,Cloudy,Potholed,Car,Minor,Ring Road
+161,2025-04-09,03:07,Mumbai,Rainy,Wet,Two-Wheeler,Serious,Sea Link Exit
+162,2025-10-17,20:53,Delhi,Cloudy,Dry,Car,Minor,Central Circle
+163,2025-03-12,08:09,Mumbai,Clear,Potholed,Auto,Minor,Sea Link Exit
+164,2025-03-23,01:18,Hyderabad,Clear,Dry,Bus,Minor,Tech Park Junction
+165,2025-09-10,15:07,Delhi,Clear,Dry,Two-Wheeler,Minor,Flyover
+166,2025-09-17,10:24,Mumbai,Clear,Dry,Car,Serious,Market Area
+167,2025-12-15,19:44,Hyderabad,Clear,Dry,Two-Wheeler,Serious,Ring Road
+168,2025-09-17,19:16,Bengaluru,Clear,Dry,Two-Wheeler,Serious,Bus Station
+169,2025-01-10,09:49,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+170,2025-11-07,22:36,Mumbai,Cloudy,Dry,Two-Wheeler,Minor,Station Road
+171,2025-06-01,09:37,Mumbai,Clear,Dry,Two-Wheeler,Minor,Sea Link Exit
+172,2025-01-04,14:56,Mumbai,Clear,Potholed,Truck,Serious,Sea Link Exit
+173,2025-07-31,08:25,Delhi,Rainy,Wet,Two-Wheeler,Minor,Central Circle
+174,2025-03-04,21:20,Hyderabad,Clear,Under Construction,Bus,Fatal,Market Area
+175,2025-06-01,06:59,Bengaluru,Cloudy,Dry,Auto,Minor,Tech Park Junction
+176,2025-06-21,01:33,Delhi,Rainy,Wet,Car,Serious,Ring Road
+177,2025-01-28,11:36,Bengaluru,Clear,Dry,Car,Serious,Tech Park Junction
+178,2025-11-07,23:17,Delhi,Rainy,Potholed,Bus,Minor,School Zone
+179,2025-07-06,20:12,Bengaluru,Rainy,Wet,Two-Wheeler,Fatal,Tech Park Junction
+180,2025-12-19,18:10,Delhi,Rainy,Potholed,Car,Minor,School Zone
+181,2025-06-19,20:13,Mumbai,Foggy,Dry,Car,Minor,Western Highway
+182,2025-08-06,20:11,Mumbai,Rainy,Wet,Truck,Minor,Sea Link Exit
+183,2025-10-24,14:44,Delhi,Rainy,Wet,Truck,Serious,Central Circle
+184,2025-03-19,09:03,Mumbai,Clear,Dry,Truck,Minor,Sea Link Exit
+185,2025-11-28,19:37,Delhi,Rainy,Wet,Car,Serious,Central Circle
+186,2025-03-09,17:56,Hyderabad,Cloudy,Dry,Car,Serious,Tech Park Junction
+187,2025-12-30,10:45,Delhi,Rainy,Wet,Truck,Minor,School Zone
+188,2025-08-22,03:24,Hyderabad,Rainy,Wet,Truck,Serious,Market Area
+189,2025-07-09,18:03,Bengaluru,Clear,Dry,Car,Serious,Tech Park Junction
+190,2025-03-18,08:50,Hyderabad,Rainy,Wet,Auto,Minor,Ring Road
+191,2025-07-27,21:00,Hyderabad,Cloudy,Dry,Truck,Serious,Tech Park Junction
+192,2025-07-21,08:40,Delhi,Clear,Dry,Car,Minor,Central Circle
+193,2025-12-26,04:40,Delhi,Clear,Dry,Two-Wheeler,Minor,Central Circle
+194,2025-11-01,19:11,Delhi,Clear,Dry,Two-Wheeler,Minor,Central Circle
+195,2025-06-26,05:44,Bengaluru,Clear,Dry,Bus,Serious,Tech Park Junction
+196,2025-05-23,06:10,Mumbai,Rainy,Potholed,Two-Wheeler,Minor,Sea Link Exit
+197,2025-05-22,17:13,Delhi,Clear,Dry,Car,Minor,Flyover
+198,2025-05-19,20:48,Mumbai,Clear,Dry,Car,Minor,Sea Link Exit
+199,2025-01-05,07:58,Mumbai,Rainy,Potholed,Truck,Minor,Sea Link Exit
+200,2025-01-14,09:15,Mumbai,Rainy,Wet,Truck,Serious,Market Area
+201,2025-10-02,19:55,Hyderabad,Rainy,Wet,Bus,Serious,Market Area
+202,2025-04-03,22:54,Delhi,Rainy,Potholed,Two-Wheeler,Minor,School Zone
+203,2025-05-31,13:46,Delhi,Rainy,Potholed,Two-Wheeler,Minor,Ring Road
+204,2025-09-12,05:08,Hyderabad,Foggy,Dry,Car,Fatal,Market Area
+205,2025-08-10,00:17,Bengaluru,Rainy,Wet,Two-Wheeler,Minor,Bus Station
+206,2025-05-12,08:40,Mumbai,Clear,Dry,Car,Minor,Station Road
+207,2025-10-02,04:59,Hyderabad,Rainy,Potholed,Auto,Fatal,Ring Road
+208,2025-02-27,18:48,Delhi,Clear,Under Construction,Car,Serious,Central Circle
+209,2025-06-22,04:25,Hyderabad,Clear,Dry,Car,Serious,Ring Road
+210,2025-02-08,13:14,Hyderabad,Clear,Dry,Car,Minor,Bus Station
+211,2025-07-14,18:57,Delhi,Cloudy,Dry,Truck,Serious,Ring Road
+212,2025-02-04,16:16,Hyderabad,Rainy,Wet,Car,Minor,Ring Road
+213,2025-12-10,07:20,Hyderabad,Clear,Dry,Car,Minor,Market Area
+214,2025-08-29,19:57,Delhi,Rainy,Wet,Two-Wheeler,Serious,Ring Road
+215,2025-03-31,18:33,Hyderabad,Clear,Dry,Car,Minor,Ring Road
+216,2025-08-12,18:15,Delhi,Rainy,Wet,Two-Wheeler,Minor,Central Circle
+217,2025-05-08,04:00,Delhi,Foggy,Dry,Car,Minor,Central Circle
+218,2025-07-09,04:25,Hyderabad,Rainy,Wet,Bus,Minor,Ring Road
+219,2025-03-03,21:59,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Station Road
+220,2025-07-02,10:25,Hyderabad,Clear,Dry,Car,Minor,Market Area
+221,2025-02-08,09:41,Delhi,Clear,Under Construction,Two-Wheeler,Minor,Flyover
+222,2025-02-25,13:15,Hyderabad,Cloudy,Dry,Two-Wheeler,Serious,Ring Road
+223,2025-08-02,17:46,Bengaluru,Rainy,Wet,Two-Wheeler,Minor,Tech Park Junction
+224,2025-07-02,22:46,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Bus Station
+225,2025-04-18,08:36,Delhi,Clear,Dry,Auto,Minor,Central Circle
+226,2025-01-22,21:46,Hyderabad,Clear,Dry,Auto,Minor,Ring Road
+227,2025-06-04,00:34,Hyderabad,Clear,Dry,Car,Serious,Tech Park Junction
+228,2025-12-04,15:22,Mumbai,Clear,Dry,Car,Minor,Western Highway
+229,2025-09-16,17:44,Delhi,Clear,Dry,Bus,Minor,Flyover
+230,2025-01-22,03:50,Bengaluru,Cloudy,Dry,Truck,Serious,Bus Station
+231,2025-12-09,05:50,Hyderabad,Clear,Dry,Car,Minor,Bus Station
+232,2025-06-04,10:12,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Bus Station
+233,2025-07-30,22:40,Mumbai,Clear,Dry,Car,Serious,Western Highway
+234,2025-01-01,17:00,Mumbai,Clear,Dry,Auto,Minor,Sea Link Exit
+235,2025-04-24,21:34,Bengaluru,Foggy,Dry,Two-Wheeler,Serious,Tech Park Junction
+236,2025-10-14,19:34,Bengaluru,Clear,Dry,Car,Serious,Outer Ring Road
+237,2025-05-01,12:21,Bengaluru,Foggy,Dry,Two-Wheeler,Fatal,Outer Ring Road
+238,2025-03-02,19:59,Hyderabad,Foggy,Dry,Two-Wheeler,Minor,Ring Road
+239,2025-02-03,00:52,Mumbai,Clear,Under Construction,Bus,Serious,Western Highway
+240,2025-12-04,03:02,Delhi,Rainy,Potholed,Two-Wheeler,Serious,Ring Road
+241,2025-10-24,19:12,Mumbai,Cloudy,Under Construction,Auto,Minor,Western Highway
+242,2025-01-17,19:12,Delhi,Clear,Dry,Bus,Serious,Ring Road
+243,2025-12-04,08:53,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Bus Station
+244,2025-10-27,14:31,Mumbai,Cloudy,Dry,Truck,Serious,Station Road
+245,2025-05-12,17:43,Bengaluru,Cloudy,Dry,Bus,Minor,Bus Station
+246,2025-08-28,20:48,Mumbai,Clear,Dry,Car,Minor,Sea Link Exit
+247,2025-04-05,17:46,Bengaluru,Rainy,Wet,Car,Minor,Bus Station
+248,2025-04-02,10:05,Mumbai,Clear,Dry,Truck,Serious,Western Highway
+249,2025-09-18,10:08,Hyderabad,Foggy,Dry,Car,Minor,Bus Station
+250,2025-03-15,11:23,Mumbai,Clear,Dry,Two-Wheeler,Minor,Sea Link Exit
+251,2025-05-10,17:20,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+252,2025-05-11,20:44,Mumbai,Rainy,Wet,Two-Wheeler,Serious,Market Area
+253,2025-02-24,12:09,Hyderabad,Cloudy,Potholed,Car,Minor,Market Area
+254,2025-10-30,08:22,Delhi,Foggy,Dry,Two-Wheeler,Serious,Central Circle
+255,2025-09-03,08:14,Bengaluru,Clear,Dry,Car,Minor,Flyover
+256,2025-11-11,18:11,Mumbai,Clear,Dry,Car,Minor,Station Road
+257,2025-07-11,19:10,Hyderabad,Cloudy,Dry,Truck,Minor,Tech Park Junction
+258,2025-03-05,03:11,Mumbai,Cloudy,Dry,Car,Minor,Western Highway
+259,2025-04-13,02:33,Delhi,Clear,Dry,Auto,Fatal,Ring Road
+260,2025-05-10,17:24,Delhi,Rainy,Wet,Auto,Serious,Central Circle
+261,2025-12-10,05:26,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+262,2025-03-28,19:28,Mumbai,Clear,Dry,Car,Minor,Market Area
+263,2025-09-10,09:44,Mumbai,Clear,Under Construction,Two-Wheeler,Minor,Western Highway
+264,2025-02-14,05:51,Mumbai,Clear,Dry,Truck,Fatal,Sea Link Exit
+265,2025-12-15,21:31,Hyderabad,Clear,Dry,Car,Minor,Ring Road
+266,2025-08-24,06:38,Bengaluru,Foggy,Dry,Two-Wheeler,Minor,Flyover
+267,2025-06-07,08:44,Hyderabad,Clear,Dry,Two-Wheeler,Serious,Ring Road
+268,2025-05-07,05:41,Hyderabad,Clear,Dry,Car,Minor,Ring Road
+269,2025-05-10,04:08,Hyderabad,Clear,Dry,Truck,Serious,Ring Road
+270,2025-03-24,00:58,Delhi,Clear,Dry,Truck,Minor,Central Circle
+271,2025-08-07,02:09,Mumbai,Clear,Dry,Two-Wheeler,Serious,Market Area
+272,2025-11-13,06:24,Hyderabad,Rainy,Wet,Two-Wheeler,Minor,Bus Station
+273,2025-03-30,01:39,Mumbai,Clear,Dry,Car,Fatal,Western Highway
+274,2025-10-01,17:24,Delhi,Rainy,Potholed,Car,Minor,Central Circle
+275,2025-07-26,18:14,Mumbai,Cloudy,Dry,Two-Wheeler,Minor,Western Highway
+276,2025-10-10,10:55,Bengaluru,Clear,Under Construction,Two-Wheeler,Serious,Outer Ring Road
+277,2025-10-08,09:04,Mumbai,Cloudy,Dry,Truck,Serious,Station Road
+278,2025-01-15,13:14,Hyderabad,Cloudy,Dry,Car,Minor,Ring Road
+279,2025-01-08,20:59,Bengaluru,Foggy,Dry,Bus,Serious,Outer Ring Road
+280,2025-12-01,20:43,Delhi,Rainy,Potholed,Car,Minor,School Zone
+281,2025-02-26,01:05,Mumbai,Rainy,Wet,Car,Serious,Western Highway
+282,2025-07-29,06:45,Bengaluru,Rainy,Wet,Car,Minor,Tech Park Junction
+283,2025-10-02,08:58,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Western Highway
+284,2025-07-03,08:05,Mumbai,Clear,Dry,Two-Wheeler,Serious,Western Highway
+285,2025-01-03,16:24,Bengaluru,Cloudy,Dry,Auto,Serious,Tech Park Junction
+286,2025-01-04,10:28,Delhi,Rainy,Wet,Truck,Minor,Central Circle
+287,2025-09-02,01:07,Mumbai,Foggy,Dry,Bus,Minor,Western Highway
+288,2025-11-24,10:12,Delhi,Clear,Potholed,Two-Wheeler,Serious,Flyover
+289,2025-05-06,14:10,Mumbai,Clear,Dry,Two-Wheeler,Minor,Market Area
+290,2025-07-18,03:11,Hyderabad,Clear,Potholed,Two-Wheeler,Minor,Bus Station
+291,2025-12-07,19:24,Bengaluru,Clear,Dry,Auto,Minor,Bus Station
+292,2025-10-29,01:27,Mumbai,Clear,Dry,Truck,Minor,Western Highway
+293,2025-07-17,21:14,Delhi,Clear,Dry,Car,Minor,Ring Road
+294,2025-08-28,03:17,Delhi,Clear,Under Construction,Auto,Fatal,Ring Road
+295,2025-12-17,20:11,Delhi,Clear,Dry,Two-Wheeler,Minor,School Zone
+296,2025-10-18,20:47,Mumbai,Clear,Dry,Car,Minor,Market Area
+297,2025-06-01,23:12,Bengaluru,Cloudy,Dry,Two-Wheeler,Serious,Tech Park Junction
+298,2025-09-10,19:54,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+299,2025-05-01,19:32,Delhi,Clear,Dry,Auto,Serious,Central Circle
+300,2025-12-03,17:48,Mumbai,Clear,Dry,Truck,Minor,Western Highway
+301,2025-02-04,19:38,Mumbai,Clear,Under Construction,Two-Wheeler,Minor,Market Area
+302,2025-03-24,04:15,Hyderabad,Clear,Dry,Two-Wheeler,Serious,Ring Road
+303,2025-05-07,15:36,Mumbai,Rainy,Wet,Car,Serious,Western Highway
+304,2025-03-15,14:16,Hyderabad,Cloudy,Dry,Two-Wheeler,Serious,Market Area
+305,2025-08-06,20:07,Delhi,Clear,Potholed,Car,Serious,Ring Road
+306,2025-09-18,12:15,Bengaluru,Rainy,Potholed,Car,Minor,Tech Park Junction
+307,2025-11-22,10:16,Mumbai,Clear,Dry,Two-Wheeler,Minor,Market Area
+308,2025-07-03,17:08,Mumbai,Clear,Under Construction,Two-Wheeler,Serious,Western Highway
+309,2025-08-15,08:01,Delhi,Clear,Dry,Two-Wheeler,Minor,Central Circle
+310,2025-08-07,05:56,Hyderabad,Clear,Potholed,Auto,Serious,Market Area
+311,2025-01-02,12:30,Bengaluru,Rainy,Potholed,Two-Wheeler,Minor,Tech Park Junction
+312,2025-09-16,10:24,Mumbai,Rainy,Wet,Car,Minor,Western Highway
+313,2025-01-09,08:55,Hyderabad,Rainy,Wet,Two-Wheeler,Serious,Ring Road
+314,2025-07-19,10:13,Hyderabad,Clear,Dry,Car,Minor,Ring Road
+315,2025-12-31,10:24,Bengaluru,Rainy,Wet,Two-Wheeler,Minor,Tech Park Junction
+316,2025-10-15,09:50,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+317,2025-07-04,10:37,Delhi,Clear,Dry,Bus,Serious,Flyover
+318,2025-04-27,18:23,Hyderabad,Clear,Dry,Bus,Minor,Bus Station
+319,2025-11-02,09:15,Hyderabad,Rainy,Potholed,Two-Wheeler,Minor,Market Area
+320,2025-11-10,22:02,Bengaluru,Cloudy,Dry,Two-Wheeler,Serious,Bus Station
+321,2025-05-15,20:05,Hyderabad,Clear,Dry,Auto,Minor,Tech Park Junction
+322,2025-02-09,13:09,Hyderabad,Rainy,Wet,Two-Wheeler,Serious,Ring Road
+323,2025-08-01,09:47,Mumbai,Rainy,Wet,Two-Wheeler,Serious,Western Highway
+324,2025-08-20,15:38,Bengaluru,Foggy,Dry,Car,Minor,Outer Ring Road
+325,2025-12-07,20:26,Mumbai,Clear,Dry,Two-Wheeler,Fatal,Sea Link Exit
+326,2025-11-21,17:46,Hyderabad,Rainy,Wet,Car,Minor,Market Area
+327,2025-03-25,19:09,Bengaluru,Rainy,Wet,Car,Minor,Tech Park Junction
+328,2025-04-03,14:12,Delhi,Cloudy,Dry,Car,Minor,School Zone
+329,2025-12-30,17:23,Bengaluru,Clear,Dry,Car,Minor,Tech Park Junction
+330,2025-04-30,09:55,Delhi,Cloudy,Dry,Car,Minor,School Zone
+331,2025-06-17,18:36,Delhi,Clear,Dry,Bus,Minor,Flyover
+332,2025-04-22,07:51,Mumbai,Foggy,Dry,Two-Wheeler,Minor,Sea Link Exit
+333,2025-05-24,18:14,Mumbai,Clear,Dry,Two-Wheeler,Minor,Sea Link Exit
+334,2025-07-25,20:50,Delhi,Clear,Dry,Car,Minor,Ring Road
+335,2025-04-17,04:04,Delhi,Clear,Dry,Two-Wheeler,Serious,Central Circle
+336,2025-05-31,17:13,Bengaluru,Clear,Under Construction,Two-Wheeler,Minor,Bus Station
+337,2025-05-09,03:31,Delhi,Clear,Dry,Two-Wheeler,Minor,Flyover
+338,2025-02-09,18:03,Mumbai,Clear,Dry,Car,Minor,Western Highway
+339,2025-10-15,03:51,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+340,2025-11-22,21:52,Delhi,Clear,Dry,Bus,Minor,Ring Road
+341,2025-06-29,05:32,Mumbai,Rainy,Wet,Bus,Minor,Station Road
+342,2025-03-16,22:18,Delhi,Cloudy,Dry,Car,Minor,Central Circle
+343,2025-08-23,19:05,Delhi,Rainy,Potholed,Two-Wheeler,Serious,Flyover
+344,2025-07-14,17:37,Hyderabad,Clear,Dry,Truck,Minor,Tech Park Junction
+345,2025-07-21,19:32,Delhi,Clear,Dry,Two-Wheeler,Minor,Flyover
+346,2025-08-06,19:45,Delhi,Cloudy,Dry,Auto,Serious,Ring Road
+347,2025-09-20,22:36,Bengaluru,Clear,Dry,Car,Serious,Outer Ring Road
+348,2025-01-15,08:07,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+349,2025-02-06,17:07,Delhi,Cloudy,Dry,Truck,Minor,Ring Road
+350,2025-02-04,03:46,Mumbai,Cloudy,Potholed,Car,Minor,Western Highway
+351,2025-02-26,17:09,Mumbai,Clear,Dry,Car,Minor,Western Highway
+352,2025-12-21,06:56,Hyderabad,Rainy,Wet,Car,Minor,Ring Road
+353,2025-09-24,16:06,Bengaluru,Clear,Dry,Car,Minor,Outer Ring Road
+354,2025-08-31,16:43,Bengaluru,Rainy,Wet,Bus,Fatal,Tech Park Junction
+355,2025-09-13,12:58,Mumbai,Clear,Potholed,Truck,Minor,Western Highway
+356,2025-01-13,14:26,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+357,2025-03-19,19:03,Hyderabad,Rainy,Wet,Car,Minor,Market Area
+358,2025-10-17,19:52,Delhi,Clear,Dry,Car,Serious,Central Circle
+359,2025-06-18,13:11,Mumbai,Rainy,Potholed,Car,Minor,Western Highway
+360,2025-07-05,17:31,Delhi,Clear,Dry,Car,Minor,Ring Road
+361,2025-10-01,21:59,Hyderabad,Cloudy,Dry,Two-Wheeler,Minor,Bus Station
+362,2025-01-28,04:44,Delhi,Foggy,Potholed,Bus,Serious,Central Circle
+363,2025-10-19,04:02,Mumbai,Clear,Dry,Two-Wheeler,Serious,Sea Link Exit
+364,2025-09-06,03:49,Delhi,Foggy,Dry,Two-Wheeler,Minor,Central Circle
+365,2025-05-28,17:09,Delhi,Clear,Dry,Car,Minor,Flyover
+366,2025-07-02,10:44,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Bus Station
+367,2025-01-28,19:37,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+368,2025-03-16,17:17,Bengaluru,Cloudy,Potholed,Two-Wheeler,Minor,Bus Station
+369,2025-03-31,09:25,Delhi,Foggy,Dry,Car,Minor,Ring Road
+370,2025-11-17,20:07,Hyderabad,Cloudy,Dry,Auto,Serious,Tech Park Junction
+371,2025-02-11,19:59,Mumbai,Cloudy,Under Construction,Car,Serious,Western Highway
+372,2025-04-17,08:14,Mumbai,Cloudy,Dry,Two-Wheeler,Minor,Western Highway
+373,2025-02-18,10:18,Delhi,Clear,Potholed,Truck,Minor,School Zone
+374,2025-04-14,09:30,Delhi,Cloudy,Dry,Two-Wheeler,Minor,School Zone
+375,2025-01-04,05:40,Hyderabad,Rainy,Potholed,Auto,Minor,Ring Road
+376,2025-04-10,05:30,Delhi,Clear,Dry,Car,Minor,School Zone
+377,2025-09-22,21:30,Delhi,Rainy,Wet,Two-Wheeler,Minor,Ring Road
+378,2025-10-08,11:34,Delhi,Clear,Dry,Car,Serious,Central Circle
+379,2025-05-19,10:51,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Bus Station
+380,2025-09-15,18:23,Mumbai,Clear,Potholed,Bus,Serious,Western Highway
+381,2025-08-14,15:49,Mumbai,Clear,Dry,Two-Wheeler,Minor,Station Road
+382,2025-11-26,21:47,Hyderabad,Clear,Dry,Truck,Minor,Tech Park Junction
+383,2025-10-21,19:57,Mumbai,Cloudy,Dry,Bus,Minor,Western Highway
+384,2025-03-25,12:54,Hyderabad,Rainy,Wet,Truck,Minor,Market Area
+385,2025-08-03,10:47,Hyderabad,Clear,Dry,Truck,Minor,Ring Road
+386,2025-10-15,23:14,Delhi,Clear,Dry,Two-Wheeler,Minor,Flyover
+387,2025-04-22,18:46,Mumbai,Clear,Dry,Car,Minor,Western Highway
+388,2025-07-29,22:44,Delhi,Clear,Potholed,Truck,Minor,Ring Road
+389,2025-05-27,04:17,Hyderabad,Foggy,Dry,Two-Wheeler,Serious,Tech Park Junction
+390,2025-04-23,20:40,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+391,2025-03-14,17:15,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Station Road
+392,2025-01-13,04:31,Delhi,Rainy,Wet,Two-Wheeler,Fatal,Flyover
+393,2025-10-01,16:47,Delhi,Rainy,Wet,Truck,Minor,Flyover
+394,2025-10-26,18:11,Mumbai,Cloudy,Dry,Car,Minor,Western Highway
+395,2025-08-26,00:20,Delhi,Clear,Dry,Car,Minor,School Zone
+396,2025-03-29,12:47,Hyderabad,Cloudy,Dry,Auto,Minor,Tech Park Junction
+397,2025-01-07,19:27,Delhi,Rainy,Wet,Two-Wheeler,Minor,Ring Road
+398,2025-08-19,09:57,Hyderabad,Foggy,Dry,Bus,Minor,Tech Park Junction
+399,2025-03-14,12:00,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Sea Link Exit
+400,2025-07-20,11:43,Hyderabad,Foggy,Dry,Two-Wheeler,Serious,Market Area
+401,2025-12-21,09:48,Bengaluru,Cloudy,Dry,Two-Wheeler,Minor,Outer Ring Road
+402,2025-01-02,21:55,Mumbai,Clear,Dry,Two-Wheeler,Serious,Sea Link Exit
+403,2025-07-30,19:09,Delhi,Foggy,Dry,Two-Wheeler,Fatal,School Zone
+404,2025-12-29,04:59,Mumbai,Rainy,Wet,Car,Minor,Station Road
+405,2025-05-03,23:23,Mumbai,Clear,Dry,Two-Wheeler,Minor,Sea Link Exit
+406,2025-10-25,20:21,Hyderabad,Cloudy,Dry,Two-Wheeler,Minor,Tech Park Junction
+407,2025-10-30,08:21,Bengaluru,Clear,Potholed,Car,Minor,Flyover
+408,2025-06-27,20:38,Delhi,Rainy,Wet,Two-Wheeler,Minor,School Zone
+409,2025-04-23,03:39,Hyderabad,Clear,Dry,Truck,Serious,Ring Road
+410,2025-09-06,23:28,Delhi,Clear,Dry,Auto,Minor,Ring Road
+411,2025-08-15,17:04,Mumbai,Foggy,Dry,Car,Minor,Station Road
+412,2025-06-23,17:59,Hyderabad,Clear,Dry,Car,Minor,Market Area
+413,2025-03-12,03:13,Mumbai,Clear,Potholed,Car,Fatal,Station Road
+414,2025-09-29,20:05,Hyderabad,Clear,Dry,Car,Serious,Tech Park Junction
+415,2025-03-19,01:35,Hyderabad,Clear,Dry,Auto,Minor,Bus Station
+416,2025-02-19,08:24,Delhi,Foggy,Dry,Auto,Serious,Central Circle
+417,2025-01-25,05:36,Mumbai,Cloudy,Dry,Car,Minor,Sea Link Exit
+418,2025-06-12,19:52,Bengaluru,Clear,Dry,Car,Minor,Tech Park Junction
+419,2025-02-13,07:05,Delhi,Rainy,Wet,Truck,Minor,Central Circle
+420,2025-05-03,20:17,Bengaluru,Clear,Dry,Two-Wheeler,Serious,Tech Park Junction
+421,2025-03-30,17:30,Delhi,Rainy,Potholed,Car,Minor,Central Circle
+422,2025-06-17,01:47,Bengaluru,Clear,Dry,Car,Minor,Outer Ring Road
+423,2025-10-11,00:36,Mumbai,Clear,Under Construction,Car,Fatal,Sea Link Exit
+424,2025-06-14,01:22,Mumbai,Clear,Dry,Two-Wheeler,Minor,Station Road
+425,2025-07-23,17:36,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Western Highway
+426,2025-02-22,19:58,Bengaluru,Clear,Dry,Two-Wheeler,Serious,Tech Park Junction
+427,2025-02-11,08:28,Hyderabad,Clear,Dry,Car,Serious,Ring Road
+428,2025-12-23,20:53,Delhi,Foggy,Under Construction,Auto,Serious,School Zone
+429,2025-08-15,02:46,Delhi,Rainy,Wet,Truck,Serious,School Zone
+430,2025-01-06,19:18,Mumbai,Clear,Potholed,Two-Wheeler,Minor,Western Highway
+431,2025-07-26,21:14,Bengaluru,Foggy,Dry,Two-Wheeler,Minor,Tech Park Junction
+432,2025-01-04,19:46,Mumbai,Cloudy,Dry,Bus,Minor,Station Road
+433,2025-01-29,18:12,Hyderabad,Clear,Dry,Bus,Serious,Tech Park Junction
+434,2025-05-17,20:20,Delhi,Rainy,Wet,Car,Serious,Ring Road
+435,2025-08-28,01:14,Mumbai,Clear,Potholed,Two-Wheeler,Minor,Western Highway
+436,2025-08-15,07:36,Hyderabad,Rainy,Potholed,Two-Wheeler,Minor,Market Area
+437,2025-10-16,04:17,Hyderabad,Clear,Dry,Bus,Serious,Ring Road
+438,2025-03-07,13:39,Hyderabad,Rainy,Wet,Car,Minor,Ring Road
+439,2025-03-11,18:56,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+440,2025-07-14,17:49,Bengaluru,Clear,Dry,Auto,Serious,Bus Station
+441,2025-11-14,20:56,Mumbai,Cloudy,Dry,Car,Minor,Station Road
+442,2025-09-21,05:01,Hyderabad,Clear,Dry,Auto,Minor,Ring Road
+443,2025-09-02,18:27,Mumbai,Cloudy,Dry,Car,Minor,Station Road
+444,2025-02-04,07:13,Bengaluru,Cloudy,Potholed,Car,Minor,Outer Ring Road
+445,2025-11-17,08:55,Delhi,Cloudy,Dry,Auto,Serious,Flyover
+446,2025-12-26,18:42,Mumbai,Clear,Dry,Auto,Minor,Market Area
+447,2025-08-01,23:19,Hyderabad,Foggy,Dry,Auto,Minor,Ring Road
+448,2025-05-03,17:33,Bengaluru,Clear,Potholed,Truck,Minor,Flyover
+449,2025-08-30,01:36,Bengaluru,Clear,Dry,Car,Minor,Bus Station
+450,2025-08-23,17:29,Hyderabad,Cloudy,Dry,Two-Wheeler,Minor,Tech Park Junction
+451,2025-12-06,01:28,Delhi,Rainy,Wet,Two-Wheeler,Minor,Ring Road
+452,2025-02-10,20:03,Hyderabad,Clear,Potholed,Auto,Minor,Ring Road
+453,2025-07-08,18:27,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+454,2025-09-16,06:20,Delhi,Foggy,Dry,Bus,Minor,School Zone
+455,2025-05-08,03:49,Mumbai,Rainy,Wet,Auto,Minor,Station Road
+456,2025-11-03,06:51,Mumbai,Clear,Dry,Auto,Minor,Station Road
+457,2025-01-24,23:45,Bengaluru,Cloudy,Dry,Auto,Minor,Outer Ring Road
+458,2025-02-08,12:01,Bengaluru,Clear,Dry,Car,Minor,Tech Park Junction
+459,2025-10-16,19:50,Hyderabad,Clear,Dry,Car,Minor,Ring Road
+460,2025-02-15,17:23,Delhi,Rainy,Wet,Auto,Minor,Central Circle
+461,2025-06-02,16:24,Delhi,Cloudy,Dry,Two-Wheeler,Serious,Central Circle
+462,2025-04-13,05:56,Delhi,Clear,Dry,Two-Wheeler,Minor,Flyover
+463,2025-09-09,22:52,Bengaluru,Clear,Dry,Auto,Serious,Bus Station
+464,2025-01-05,09:03,Delhi,Clear,Dry,Car,Serious,Central Circle
+465,2025-05-11,16:21,Hyderabad,Cloudy,Dry,Car,Minor,Tech Park Junction
+466,2025-12-26,18:44,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+467,2025-05-15,17:32,Delhi,Clear,Dry,Car,Minor,Flyover
+468,2025-08-07,21:15,Bengaluru,Cloudy,Dry,Auto,Minor,Bus Station
+469,2025-12-27,05:31,Hyderabad,Clear,Under Construction,Car,Minor,Ring Road
+470,2025-08-10,14:51,Hyderabad,Rainy,Wet,Two-Wheeler,Minor,Ring Road
+471,2025-10-03,10:13,Delhi,Clear,Dry,Car,Serious,Ring Road
+472,2025-12-17,12:44,Hyderabad,Foggy,Dry,Truck,Minor,Ring Road
+473,2025-08-14,04:44,Hyderabad,Clear,Dry,Auto,Serious,Market Area
+474,2025-10-31,04:53,Bengaluru,Clear,Dry,Two-Wheeler,Serious,Tech Park Junction
+475,2025-07-05,08:17,Delhi,Clear,Dry,Car,Minor,Flyover
+476,2025-10-25,09:12,Bengaluru,Rainy,Potholed,Two-Wheeler,Serious,Tech Park Junction
+477,2025-08-23,11:32,Delhi,Foggy,Dry,Car,Fatal,Ring Road
+478,2025-05-04,17:31,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+479,2025-07-23,17:24,Bengaluru,Clear,Dry,Car,Minor,Tech Park Junction
+480,2025-05-03,10:46,Mumbai,Cloudy,Dry,Car,Minor,Market Area
+481,2025-05-25,10:47,Mumbai,Clear,Under Construction,Two-Wheeler,Minor,Western Highway
+482,2025-04-17,07:14,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+483,2025-06-29,16:47,Delhi,Rainy,Wet,Two-Wheeler,Minor,Ring Road
+484,2025-05-07,09:13,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+485,2025-08-17,01:24,Hyderabad,Clear,Dry,Car,Serious,Market Area
+486,2025-05-15,10:01,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Bus Station
+487,2025-06-29,12:20,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+488,2025-02-21,08:57,Delhi,Clear,Potholed,Auto,Minor,Central Circle
+489,2025-05-22,16:26,Bengaluru,Rainy,Wet,Two-Wheeler,Serious,Outer Ring Road
+490,2025-05-10,16:42,Mumbai,Rainy,Wet,Truck,Minor,Sea Link Exit
+491,2025-12-17,18:06,Delhi,Clear,Dry,Car,Minor,Central Circle
+492,2025-06-13,17:38,Delhi,Foggy,Potholed,Car,Serious,Ring Road
+493,2025-01-08,17:22,Delhi,Clear,Dry,Car,Minor,Flyover
+494,2025-04-23,09:44,Bengaluru,Rainy,Wet,Two-Wheeler,Serious,Bus Station
+495,2025-09-24,19:55,Delhi,Clear,Dry,Truck,Minor,Central Circle
+496,2025-03-02,15:31,Hyderabad,Foggy,Dry,Truck,Minor,Bus Station
+497,2025-03-01,11:06,Hyderabad,Clear,Potholed,Two-Wheeler,Minor,Bus Station
+498,2025-05-17,17:28,Bengaluru,Clear,Dry,Bus,Serious,Tech Park Junction
+499,2025-05-11,10:07,Bengaluru,Clear,Dry,Car,Serious,Bus Station
+500,2025-06-25,14:26,Bengaluru,Clear,Potholed,Auto,Minor,Outer Ring Road
+501,2025-01-13,18:03,Hyderabad,Clear,Dry,Truck,Serious,Market Area
+502,2025-09-21,20:38,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Station Road
+503,2025-03-20,21:18,Delhi,Foggy,Dry,Truck,Serious,School Zone
+504,2025-09-17,13:12,Delhi,Clear,Dry,Auto,Serious,Central Circle
+505,2025-07-26,14:01,Hyderabad,Cloudy,Potholed,Bus,Minor,Market Area
+506,2025-03-15,19:53,Delhi,Foggy,Dry,Two-Wheeler,Minor,Ring Road
+507,2025-06-21,09:50,Hyderabad,Cloudy,Dry,Truck,Minor,Market Area
+508,2025-01-14,20:48,Mumbai,Rainy,Wet,Car,Minor,Market Area
+509,2025-09-14,13:03,Hyderabad,Rainy,Potholed,Two-Wheeler,Minor,Tech Park Junction
+510,2025-04-21,04:20,Hyderabad,Clear,Dry,Truck,Minor,Ring Road
+511,2025-05-20,02:58,Hyderabad,Rainy,Potholed,Car,Serious,Bus Station
+512,2025-02-27,20:34,Bengaluru,Cloudy,Potholed,Truck,Minor,Bus Station
+513,2025-05-14,02:07,Delhi,Clear,Dry,Car,Minor,Central Circle
+514,2025-05-25,08:08,Bengaluru,Clear,Potholed,Two-Wheeler,Minor,Tech Park Junction
+515,2025-03-24,09:15,Mumbai,Clear,Dry,Auto,Minor,Station Road
+516,2025-12-24,06:58,Mumbai,Cloudy,Dry,Car,Minor,Western Highway
+517,2025-04-13,09:10,Mumbai,Clear,Dry,Car,Serious,Western Highway
+518,2025-03-08,18:54,Delhi,Rainy,Potholed,Two-Wheeler,Fatal,Central Circle
+519,2025-07-20,00:40,Mumbai,Foggy,Dry,Two-Wheeler,Serious,Market Area
+520,2025-04-27,19:55,Delhi,Cloudy,Dry,Car,Minor,Ring Road
+521,2025-06-15,20:49,Delhi,Clear,Under Construction,Car,Minor,School Zone
+522,2025-09-22,10:19,Bengaluru,Foggy,Dry,Auto,Fatal,Flyover
+523,2025-01-29,05:49,Hyderabad,Cloudy,Potholed,Auto,Serious,Ring Road
+524,2025-07-05,17:10,Mumbai,Clear,Potholed,Bus,Serious,Western Highway
+525,2025-01-08,04:17,Hyderabad,Rainy,Wet,Two-Wheeler,Serious,Tech Park Junction
+526,2025-01-17,10:12,Hyderabad,Clear,Dry,Car,Minor,Tech Park Junction
+527,2025-02-03,22:07,Delhi,Rainy,Wet,Two-Wheeler,Minor,Ring Road
+528,2025-03-01,23:05,Mumbai,Clear,Potholed,Truck,Serious,Sea Link Exit
+529,2025-05-08,19:11,Delhi,Clear,Dry,Car,Serious,Central Circle
+530,2025-12-08,09:07,Hyderabad,Clear,Dry,Auto,Minor,Tech Park Junction
+531,2025-11-27,18:22,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Bus Station
+532,2025-02-07,18:04,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+533,2025-12-28,10:03,Mumbai,Rainy,Wet,Auto,Fatal,Western Highway
+534,2025-08-20,17:59,Bengaluru,Clear,Dry,Car,Minor,Tech Park Junction
+535,2025-07-22,00:05,Hyderabad,Clear,Potholed,Truck,Serious,Bus Station
+536,2025-10-17,07:04,Delhi,Rainy,Wet,Auto,Minor,School Zone
+537,2025-06-26,14:01,Bengaluru,Rainy,Potholed,Car,Minor,Bus Station
+538,2025-04-07,05:07,Delhi,Clear,Dry,Car,Serious,Ring Road
+539,2025-07-13,06:31,Delhi,Cloudy,Under Construction,Car,Minor,Central Circle
+540,2025-09-22,20:49,Mumbai,Clear,Dry,Truck,Serious,Western Highway
+541,2025-09-07,23:44,Delhi,Foggy,Dry,Auto,Fatal,Ring Road
+542,2025-03-04,15:34,Delhi,Clear,Dry,Two-Wheeler,Serious,Ring Road
+543,2025-12-09,20:05,Hyderabad,Rainy,Wet,Bus,Minor,Tech Park Junction
+544,2025-04-14,23:46,Hyderabad,Cloudy,Dry,Two-Wheeler,Serious,Ring Road
+545,2025-10-27,05:02,Delhi,Foggy,Potholed,Car,Serious,Central Circle
+546,2025-04-24,11:37,Delhi,Rainy,Wet,Truck,Minor,School Zone
+547,2025-01-24,10:24,Mumbai,Rainy,Wet,Truck,Minor,Sea Link Exit
+548,2025-12-30,02:52,Bengaluru,Clear,Dry,Car,Serious,Tech Park Junction
+549,2025-08-03,19:18,Delhi,Rainy,Wet,Two-Wheeler,Minor,School Zone
+550,2025-03-20,11:38,Mumbai,Foggy,Dry,Two-Wheeler,Minor,Station Road
+551,2025-01-01,12:26,Mumbai,Cloudy,Dry,Two-Wheeler,Minor,Station Road
+552,2025-02-17,05:31,Delhi,Clear,Dry,Two-Wheeler,Minor,Flyover
+553,2025-03-04,06:56,Delhi,Clear,Under Construction,Truck,Minor,School Zone
+554,2025-12-04,20:42,Delhi,Rainy,Wet,Two-Wheeler,Minor,Central Circle
+555,2025-03-06,01:24,Mumbai,Clear,Dry,Two-Wheeler,Serious,Station Road
+556,2025-03-01,08:26,Delhi,Clear,Dry,Bus,Minor,Central Circle
+557,2025-11-02,09:42,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+558,2025-11-17,13:20,Bengaluru,Rainy,Wet,Two-Wheeler,Serious,Bus Station
+559,2025-03-18,16:10,Hyderabad,Clear,Under Construction,Auto,Serious,Ring Road
+560,2025-08-26,13:28,Delhi,Clear,Dry,Two-Wheeler,Serious,Ring Road
+561,2025-07-15,03:04,Mumbai,Clear,Dry,Two-Wheeler,Serious,Western Highway
+562,2025-07-30,08:10,Hyderabad,Cloudy,Dry,Car,Fatal,Ring Road
+563,2025-04-24,20:25,Delhi,Rainy,Wet,Two-Wheeler,Minor,Central Circle
+564,2025-10-02,17:47,Delhi,Clear,Potholed,Two-Wheeler,Fatal,Central Circle
+565,2025-11-18,17:46,Mumbai,Clear,Dry,Two-Wheeler,Serious,Western Highway
+566,2025-09-22,17:15,Delhi,Rainy,Wet,Two-Wheeler,Minor,Ring Road
+567,2025-11-26,19:25,Mumbai,Clear,Under Construction,Truck,Serious,Market Area
+568,2025-02-10,02:09,Hyderabad,Rainy,Wet,Car,Serious,Bus Station
+569,2025-08-28,10:45,Mumbai,Clear,Potholed,Two-Wheeler,Serious,Station Road
+570,2025-12-31,15:14,Mumbai,Cloudy,Dry,Two-Wheeler,Serious,Western Highway
+571,2025-07-15,09:47,Delhi,Clear,Potholed,Auto,Minor,Ring Road
+572,2025-12-10,20:50,Bengaluru,Rainy,Wet,Two-Wheeler,Minor,Tech Park Junction
+573,2025-05-08,13:41,Delhi,Clear,Dry,Truck,Minor,Ring Road
+574,2025-11-24,19:19,Hyderabad,Cloudy,Dry,Two-Wheeler,Serious,Bus Station
+575,2025-12-09,20:57,Mumbai,Cloudy,Dry,Auto,Serious,Sea Link Exit
+576,2025-08-16,13:41,Hyderabad,Rainy,Wet,Two-Wheeler,Serious,Ring Road
+577,2025-09-15,20:38,Delhi,Clear,Dry,Two-Wheeler,Serious,School Zone
+578,2025-07-10,16:51,Hyderabad,Clear,Dry,Car,Fatal,Market Area
+579,2025-04-26,20:52,Mumbai,Foggy,Potholed,Two-Wheeler,Minor,Western Highway
+580,2025-07-15,09:04,Delhi,Rainy,Potholed,Bus,Fatal,Central Circle
+581,2025-12-18,13:52,Delhi,Clear,Dry,Car,Minor,Ring Road
+582,2025-01-06,14:45,Mumbai,Clear,Under Construction,Car,Minor,Market Area
+583,2025-03-16,03:12,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+584,2025-07-02,10:18,Delhi,Foggy,Dry,Car,Minor,Flyover
+585,2025-05-04,20:45,Mumbai,Rainy,Potholed,Two-Wheeler,Minor,Western Highway
+586,2025-08-16,17:12,Hyderabad,Rainy,Wet,Auto,Minor,Bus Station
+587,2025-05-12,06:27,Bengaluru,Rainy,Wet,Bus,Minor,Outer Ring Road
+588,2025-08-29,09:41,Mumbai,Clear,Dry,Car,Serious,Station Road
+589,2025-02-08,06:39,Mumbai,Clear,Dry,Truck,Minor,Western Highway
+590,2025-05-02,00:54,Hyderabad,Clear,Potholed,Car,Serious,Bus Station
+591,2025-09-10,21:06,Mumbai,Foggy,Dry,Car,Minor,Station Road
+592,2025-06-22,11:17,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+593,2025-09-18,09:59,Mumbai,Clear,Dry,Car,Minor,Market Area
+594,2025-08-21,17:34,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+595,2025-04-30,00:14,Mumbai,Clear,Dry,Two-Wheeler,Serious,Western Highway
+596,2025-06-06,08:17,Bengaluru,Rainy,Potholed,Truck,Minor,Outer Ring Road
+597,2025-12-19,18:20,Bengaluru,Clear,Dry,Two-Wheeler,Serious,Tech Park Junction
+598,2025-12-18,17:33,Hyderabad,Clear,Potholed,Car,Minor,Market Area
+599,2025-01-13,23:17,Hyderabad,Rainy,Wet,Two-Wheeler,Serious,Ring Road
+600,2025-09-15,17:37,Delhi,Clear,Potholed,Car,Fatal,Ring Road
+601,2025-06-29,12:26,Bengaluru,Clear,Dry,Truck,Minor,Tech Park Junction
+602,2025-01-01,19:36,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+603,2025-08-20,20:09,Hyderabad,Foggy,Dry,Car,Minor,Bus Station
+604,2025-01-09,18:37,Mumbai,Clear,Dry,Car,Minor,Station Road
+605,2025-04-27,22:55,Hyderabad,Rainy,Potholed,Truck,Minor,Market Area
+606,2025-09-09,19:08,Delhi,Cloudy,Dry,Two-Wheeler,Minor,Ring Road
+607,2025-10-24,20:19,Delhi,Rainy,Potholed,Truck,Serious,Flyover
+608,2025-05-31,04:41,Mumbai,Clear,Dry,Car,Fatal,Western Highway
+609,2025-10-23,18:37,Delhi,Rainy,Wet,Car,Minor,Ring Road
+610,2025-11-03,11:40,Mumbai,Clear,Dry,Two-Wheeler,Minor,Sea Link Exit
+611,2025-06-13,15:33,Delhi,Clear,Dry,Two-Wheeler,Minor,Central Circle
+612,2025-03-05,17:40,Hyderabad,Clear,Dry,Car,Minor,Tech Park Junction
+613,2025-08-29,22:36,Delhi,Clear,Dry,Two-Wheeler,Serious,School Zone
+614,2025-01-06,23:04,Delhi,Clear,Under Construction,Car,Serious,Flyover
+615,2025-11-23,09:45,Delhi,Clear,Dry,Car,Minor,Ring Road
+616,2025-05-22,18:26,Mumbai,Clear,Dry,Car,Minor,Western Highway
+617,2025-10-05,18:03,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+618,2025-09-26,09:24,Delhi,Rainy,Wet,Two-Wheeler,Minor,Flyover
+619,2025-06-22,04:26,Hyderabad,Cloudy,Dry,Car,Minor,Bus Station
+620,2025-12-21,01:05,Hyderabad,Clear,Dry,Car,Serious,Bus Station
+621,2025-10-18,19:59,Delhi,Rainy,Wet,Auto,Minor,Ring Road
+622,2025-11-19,13:13,Mumbai,Clear,Dry,Car,Serious,Sea Link Exit
+623,2025-02-04,23:19,Hyderabad,Clear,Dry,Car,Minor,Market Area
+624,2025-06-26,12:26,Hyderabad,Clear,Dry,Two-Wheeler,Serious,Tech Park Junction
+625,2025-12-14,23:49,Hyderabad,Clear,Dry,Auto,Minor,Market Area
+626,2025-10-24,10:44,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+627,2025-06-15,19:46,Delhi,Clear,Dry,Two-Wheeler,Serious,Ring Road
+628,2025-01-26,03:14,Hyderabad,Clear,Dry,Two-Wheeler,Serious,Bus Station
+629,2025-04-14,15:50,Delhi,Clear,Potholed,Two-Wheeler,Minor,Central Circle
+630,2025-07-28,19:49,Mumbai,Clear,Dry,Truck,Minor,Western Highway
+631,2025-08-23,21:27,Mumbai,Clear,Dry,Two-Wheeler,Serious,Western Highway
+632,2025-12-04,19:32,Hyderabad,Clear,Dry,Two-Wheeler,Serious,Ring Road
+633,2025-02-03,01:02,Delhi,Clear,Dry,Two-Wheeler,Serious,School Zone
+634,2025-05-25,10:45,Bengaluru,Clear,Dry,Auto,Minor,Tech Park Junction
+635,2025-04-10,01:57,Mumbai,Clear,Potholed,Bus,Minor,Western Highway
+636,2025-12-17,03:28,Hyderabad,Clear,Potholed,Auto,Minor,Tech Park Junction
+637,2025-03-02,18:32,Mumbai,Clear,Dry,Truck,Minor,Station Road
+638,2025-03-22,18:29,Hyderabad,Cloudy,Dry,Auto,Minor,Ring Road
+639,2025-04-19,19:04,Bengaluru,Clear,Dry,Car,Serious,Tech Park Junction
+640,2025-02-08,20:37,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+641,2025-08-23,18:43,Bengaluru,Clear,Dry,Two-Wheeler,Serious,Tech Park Junction
+642,2025-07-11,19:55,Delhi,Cloudy,Dry,Two-Wheeler,Serious,Ring Road
+643,2025-07-23,01:55,Mumbai,Rainy,Wet,Car,Serious,Western Highway
+644,2025-11-28,08:29,Bengaluru,Rainy,Wet,Two-Wheeler,Minor,Bus Station
+645,2025-06-08,17:57,Hyderabad,Cloudy,Dry,Two-Wheeler,Minor,Bus Station
+646,2025-04-24,20:31,Delhi,Clear,Dry,Car,Minor,School Zone
+647,2025-05-18,00:38,Hyderabad,Cloudy,Dry,Two-Wheeler,Minor,Ring Road
+648,2025-10-20,14:36,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+649,2025-07-12,18:59,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Market Area
+650,2025-03-03,01:44,Hyderabad,Clear,Dry,Car,Minor,Tech Park Junction
+651,2025-09-09,10:07,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Outer Ring Road
+652,2025-09-30,20:04,Hyderabad,Cloudy,Dry,Two-Wheeler,Serious,Ring Road
+653,2025-04-02,18:24,Hyderabad,Clear,Dry,Two-Wheeler,Serious,Ring Road
+654,2025-07-23,08:30,Delhi,Cloudy,Dry,Bus,Minor,Central Circle
+655,2025-07-25,20:40,Mumbai,Clear,Dry,Two-Wheeler,Serious,Station Road
+656,2025-03-05,09:28,Bengaluru,Rainy,Wet,Two-Wheeler,Minor,Tech Park Junction
+657,2025-01-04,20:30,Delhi,Cloudy,Potholed,Auto,Minor,School Zone
+658,2025-09-20,09:55,Delhi,Clear,Dry,Truck,Serious,Central Circle
+659,2025-08-13,17:20,Mumbai,Cloudy,Potholed,Two-Wheeler,Minor,Station Road
+660,2025-09-18,10:29,Hyderabad,Rainy,Wet,Two-Wheeler,Minor,Ring Road
+661,2025-05-18,08:33,Bengaluru,Rainy,Wet,Two-Wheeler,Minor,Bus Station
+662,2025-07-08,20:28,Hyderabad,Clear,Dry,Car,Minor,Tech Park Junction
+663,2025-12-25,06:58,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+664,2025-03-24,03:57,Mumbai,Rainy,Wet,Auto,Minor,Station Road
+665,2025-08-27,09:30,Mumbai,Clear,Dry,Truck,Minor,Sea Link Exit
+666,2025-02-18,18:27,Delhi,Clear,Dry,Car,Minor,Flyover
+667,2025-01-24,19:35,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+668,2025-12-16,23:10,Delhi,Cloudy,Dry,Truck,Minor,School Zone
+669,2025-02-17,09:25,Bengaluru,Clear,Dry,Bus,Serious,Outer Ring Road
+670,2025-08-28,10:13,Mumbai,Rainy,Wet,Bus,Serious,Western Highway
+671,2025-07-07,04:08,Mumbai,Cloudy,Dry,Two-Wheeler,Minor,Western Highway
+672,2025-10-23,16:05,Hyderabad,Clear,Dry,Car,Serious,Ring Road
+673,2025-07-19,23:35,Delhi,Clear,Dry,Truck,Minor,Ring Road
+674,2025-09-12,18:00,Mumbai,Rainy,Wet,Auto,Minor,Station Road
+675,2025-11-23,17:38,Delhi,Clear,Dry,Car,Minor,Flyover
+676,2025-10-30,10:25,Hyderabad,Rainy,Wet,Car,Minor,Ring Road
+677,2025-09-21,20:21,Delhi,Rainy,Wet,Car,Serious,School Zone
+678,2025-03-01,13:46,Delhi,Rainy,Wet,Car,Fatal,Ring Road
+679,2025-03-03,04:32,Bengaluru,Clear,Dry,Auto,Minor,Outer Ring Road
+680,2025-07-01,10:44,Hyderabad,Rainy,Wet,Car,Minor,Bus Station
+681,2025-08-29,02:42,Bengaluru,Rainy,Wet,Two-Wheeler,Serious,Bus Station
+682,2025-09-01,07:01,Hyderabad,Clear,Potholed,Two-Wheeler,Minor,Market Area
+683,2025-10-15,00:12,Mumbai,Rainy,Potholed,Car,Minor,Sea Link Exit
+684,2025-02-07,12:34,Hyderabad,Cloudy,Dry,Truck,Fatal,Ring Road
+685,2025-03-05,17:58,Mumbai,Rainy,Wet,Two-Wheeler,Serious,Western Highway
+686,2025-02-24,09:09,Delhi,Clear,Dry,Two-Wheeler,Fatal,Central Circle
+687,2025-07-17,10:06,Hyderabad,Clear,Potholed,Auto,Minor,Ring Road
+688,2025-08-20,22:56,Mumbai,Clear,Dry,Car,Minor,Western Highway
+689,2025-02-12,18:58,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+690,2025-11-14,15:10,Bengaluru,Clear,Dry,Two-Wheeler,Serious,Flyover
+691,2025-04-21,08:24,Delhi,Cloudy,Dry,Two-Wheeler,Minor,School Zone
+692,2025-08-30,20:37,Delhi,Clear,Dry,Two-Wheeler,Minor,Flyover
+693,2025-10-02,08:11,Hyderabad,Foggy,Potholed,Car,Minor,Tech Park Junction
+694,2025-01-14,09:19,Delhi,Clear,Potholed,Car,Serious,Ring Road
+695,2025-11-12,20:23,Hyderabad,Clear,Dry,Car,Serious,Ring Road
+696,2025-12-21,14:38,Mumbai,Clear,Dry,Car,Minor,Sea Link Exit
+697,2025-12-16,18:18,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Market Area
+698,2025-02-20,17:24,Delhi,Foggy,Dry,Two-Wheeler,Serious,Ring Road
+699,2025-05-24,17:17,Mumbai,Cloudy,Dry,Two-Wheeler,Minor,Station Road
+700,2025-03-26,09:45,Delhi,Cloudy,Dry,Two-Wheeler,Minor,Central Circle
+701,2025-06-14,08:09,Mumbai,Clear,Potholed,Bus,Minor,Western Highway
+702,2025-12-22,09:13,Mumbai,Foggy,Under Construction,Two-Wheeler,Minor,Western Highway
+703,2025-10-06,05:14,Mumbai,Clear,Dry,Car,Minor,Station Road
+704,2025-10-09,20:54,Hyderabad,Cloudy,Dry,Two-Wheeler,Fatal,Market Area
+705,2025-06-04,08:56,Mumbai,Clear,Dry,Two-Wheeler,Minor,Market Area
+706,2025-12-08,15:30,Delhi,Clear,Dry,Two-Wheeler,Minor,Central Circle
+707,2025-12-02,19:09,Mumbai,Clear,Dry,Car,Minor,Sea Link Exit
+708,2025-10-22,19:45,Hyderabad,Clear,Dry,Car,Minor,Tech Park Junction
+709,2025-10-25,11:29,Delhi,Clear,Dry,Truck,Minor,Ring Road
+710,2025-08-26,12:50,Mumbai,Cloudy,Potholed,Two-Wheeler,Minor,Sea Link Exit
+711,2025-02-04,23:21,Hyderabad,Foggy,Dry,Car,Minor,Market Area
+712,2025-04-14,18:59,Hyderabad,Cloudy,Dry,Bus,Minor,Market Area
+713,2025-10-08,19:48,Mumbai,Clear,Dry,Two-Wheeler,Serious,Western Highway
+714,2025-04-30,20:13,Mumbai,Rainy,Potholed,Two-Wheeler,Minor,Market Area
+715,2025-03-04,19:43,Delhi,Clear,Dry,Two-Wheeler,Minor,School Zone
+716,2025-12-12,06:17,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+717,2025-06-28,16:20,Delhi,Clear,Dry,Truck,Minor,Ring Road
+718,2025-11-11,03:15,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+719,2025-04-14,17:40,Delhi,Rainy,Potholed,Car,Serious,Flyover
+720,2025-05-12,22:15,Delhi,Clear,Dry,Bus,Minor,Central Circle
+721,2025-05-06,14:38,Mumbai,Clear,Potholed,Two-Wheeler,Serious,Western Highway
+722,2025-05-17,11:34,Hyderabad,Rainy,Wet,Car,Minor,Tech Park Junction
+723,2025-06-09,01:45,Mumbai,Clear,Dry,Two-Wheeler,Serious,Western Highway
+724,2025-04-19,22:59,Bengaluru,Cloudy,Dry,Car,Minor,Outer Ring Road
+725,2025-10-25,03:00,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+726,2025-04-30,01:59,Hyderabad,Foggy,Dry,Two-Wheeler,Minor,Market Area
+727,2025-06-11,08:06,Delhi,Rainy,Wet,Two-Wheeler,Minor,Central Circle
+728,2025-11-11,02:31,Mumbai,Rainy,Wet,Car,Fatal,Western Highway
+729,2025-06-09,12:20,Hyderabad,Rainy,Potholed,Car,Serious,Market Area
+730,2025-01-04,14:38,Delhi,Cloudy,Under Construction,Bus,Minor,School Zone
+731,2025-01-01,09:43,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Station Road
+732,2025-06-09,01:51,Mumbai,Clear,Dry,Auto,Serious,Market Area
+733,2025-08-25,04:24,Delhi,Clear,Dry,Two-Wheeler,Serious,Central Circle
+734,2025-12-11,10:55,Mumbai,Rainy,Wet,Truck,Serious,Sea Link Exit
+735,2025-02-17,02:19,Delhi,Clear,Potholed,Bus,Serious,Ring Road
+736,2025-07-18,18:12,Mumbai,Clear,Dry,Car,Serious,Sea Link Exit
+737,2025-04-16,07:22,Hyderabad,Clear,Dry,Car,Minor,Ring Road
+738,2025-06-14,09:31,Mumbai,Clear,Dry,Bus,Fatal,Western Highway
+739,2025-06-11,10:40,Bengaluru,Clear,Dry,Bus,Minor,Tech Park Junction
+740,2025-04-25,10:49,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Western Highway
+741,2025-01-07,00:13,Hyderabad,Foggy,Dry,Truck,Fatal,Bus Station
+742,2025-01-27,04:18,Delhi,Foggy,Potholed,Two-Wheeler,Minor,School Zone
+743,2025-07-10,20:56,Bengaluru,Clear,Under Construction,Car,Minor,Bus Station
+744,2025-03-23,00:26,Bengaluru,Clear,Dry,Car,Minor,Tech Park Junction
+745,2025-04-30,14:14,Delhi,Rainy,Wet,Truck,Minor,School Zone
+746,2025-02-03,13:59,Mumbai,Clear,Dry,Car,Serious,Sea Link Exit
+747,2025-01-19,09:26,Delhi,Rainy,Wet,Two-Wheeler,Serious,Ring Road
+748,2025-02-16,11:59,Delhi,Clear,Dry,Car,Minor,Central Circle
+749,2025-05-18,19:55,Bengaluru,Cloudy,Potholed,Two-Wheeler,Fatal,Bus Station
+750,2025-03-01,20:54,Delhi,Clear,Dry,Car,Minor,Ring Road
+751,2025-03-26,08:34,Mumbai,Foggy,Dry,Car,Serious,Station Road
+752,2025-04-21,09:47,Hyderabad,Rainy,Wet,Bus,Minor,Tech Park Junction
+753,2025-04-17,08:57,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+754,2025-01-05,13:16,Hyderabad,Rainy,Wet,Two-Wheeler,Minor,Market Area
+755,2025-02-12,18:02,Hyderabad,Clear,Dry,Car,Minor,Market Area
+756,2025-12-13,08:19,Mumbai,Foggy,Dry,Two-Wheeler,Serious,Sea Link Exit
+757,2025-09-01,09:38,Delhi,Rainy,Wet,Two-Wheeler,Minor,School Zone
+758,2025-02-15,21:32,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Bus Station
+759,2025-04-14,01:04,Delhi,Clear,Dry,Car,Serious,Central Circle
+760,2025-05-20,12:33,Bengaluru,Rainy,Wet,Two-Wheeler,Minor,Outer Ring Road
+761,2025-11-27,18:10,Delhi,Clear,Dry,Car,Minor,Central Circle
+762,2025-11-18,05:30,Delhi,Cloudy,Dry,Truck,Serious,Central Circle
+763,2025-10-09,01:34,Hyderabad,Rainy,Potholed,Car,Fatal,Ring Road
+764,2025-02-08,05:38,Delhi,Rainy,Wet,Two-Wheeler,Minor,Flyover
+765,2025-06-29,21:24,Hyderabad,Clear,Dry,Two-Wheeler,Fatal,Tech Park Junction
+766,2025-06-26,00:24,Hyderabad,Rainy,Wet,Two-Wheeler,Serious,Market Area
+767,2025-08-21,06:40,Hyderabad,Cloudy,Dry,Car,Minor,Bus Station
+768,2025-11-05,01:44,Delhi,Clear,Dry,Car,Minor,Flyover
+769,2025-04-28,04:48,Delhi,Clear,Dry,Two-Wheeler,Serious,Ring Road
+770,2025-07-23,17:20,Bengaluru,Clear,Dry,Two-Wheeler,Serious,Tech Park Junction
+771,2025-04-07,08:25,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+772,2025-03-18,16:19,Bengaluru,Rainy,Wet,Two-Wheeler,Fatal,Tech Park Junction
+773,2025-04-25,17:31,Hyderabad,Clear,Dry,Auto,Serious,Market Area
+774,2025-09-26,20:07,Bengaluru,Rainy,Potholed,Two-Wheeler,Minor,Tech Park Junction
+775,2025-06-09,00:25,Bengaluru,Clear,Dry,Two-Wheeler,Serious,Tech Park Junction
+776,2025-09-06,20:11,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+777,2025-09-10,17:31,Hyderabad,Clear,Dry,Two-Wheeler,Serious,Tech Park Junction
+778,2025-05-13,05:51,Hyderabad,Cloudy,Dry,Two-Wheeler,Serious,Tech Park Junction
+779,2025-12-15,19:59,Bengaluru,Rainy,Wet,Two-Wheeler,Minor,Tech Park Junction
+780,2025-01-17,20:26,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+781,2025-11-24,08:03,Mumbai,Foggy,Dry,Two-Wheeler,Minor,Western Highway
+782,2025-01-03,21:13,Mumbai,Clear,Dry,Car,Serious,Western Highway
+783,2025-05-20,12:06,Hyderabad,Clear,Dry,Car,Minor,Ring Road
+784,2025-10-29,17:45,Hyderabad,Clear,Dry,Two-Wheeler,Serious,Ring Road
+785,2025-09-07,23:59,Bengaluru,Cloudy,Dry,Truck,Minor,Tech Park Junction
+786,2025-04-28,10:33,Bengaluru,Rainy,Wet,Two-Wheeler,Minor,Flyover
+787,2025-11-20,19:10,Bengaluru,Rainy,Wet,Auto,Serious,Outer Ring Road
+788,2025-02-20,09:01,Mumbai,Clear,Potholed,Auto,Minor,Sea Link Exit
+789,2025-09-02,19:58,Hyderabad,Clear,Dry,Car,Minor,Ring Road
+790,2025-07-09,17:18,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Western Highway
+791,2025-03-17,07:06,Mumbai,Clear,Dry,Truck,Minor,Market Area
+792,2025-12-03,10:10,Hyderabad,Cloudy,Dry,Two-Wheeler,Minor,Ring Road
+793,2025-10-07,09:15,Delhi,Rainy,Potholed,Two-Wheeler,Minor,Central Circle
+794,2025-01-04,02:39,Bengaluru,Clear,Dry,Car,Serious,Flyover
+795,2025-02-01,01:53,Mumbai,Rainy,Wet,Car,Minor,Station Road
+796,2025-01-21,09:16,Mumbai,Cloudy,Dry,Truck,Minor,Western Highway
+797,2025-06-01,00:41,Mumbai,Clear,Under Construction,Bus,Minor,Station Road
+798,2025-06-02,06:03,Hyderabad,Rainy,Wet,Truck,Minor,Ring Road
+799,2025-09-22,18:00,Mumbai,Cloudy,Dry,Bus,Fatal,Western Highway
+800,2025-09-04,18:03,Mumbai,Clear,Dry,Car,Minor,Western Highway
+801,2025-01-06,18:55,Mumbai,Cloudy,Dry,Car,Minor,Market Area
+802,2025-06-23,09:34,Mumbai,Clear,Dry,Auto,Minor,Sea Link Exit
+803,2025-10-14,20:48,Bengaluru,Rainy,Wet,Auto,Serious,Tech Park Junction
+804,2025-11-24,17:01,Hyderabad,Foggy,Dry,Truck,Serious,Ring Road
+805,2025-04-17,04:01,Hyderabad,Rainy,Wet,Bus,Serious,Tech Park Junction
+806,2025-01-17,05:50,Hyderabad,Clear,Dry,Car,Fatal,Bus Station
+807,2025-02-25,18:06,Hyderabad,Rainy,Wet,Two-Wheeler,Minor,Ring Road
+808,2025-05-05,06:09,Delhi,Clear,Dry,Truck,Fatal,Ring Road
+809,2025-06-11,14:31,Delhi,Clear,Dry,Two-Wheeler,Minor,School Zone
+810,2025-05-09,23:36,Bengaluru,Clear,Dry,Two-Wheeler,Serious,Flyover
+811,2025-02-03,00:13,Delhi,Rainy,Potholed,Two-Wheeler,Serious,School Zone
+812,2025-05-05,00:26,Mumbai,Clear,Dry,Car,Fatal,Western Highway
+813,2025-04-16,23:40,Hyderabad,Clear,Dry,Car,Minor,Ring Road
+814,2025-06-28,16:26,Mumbai,Cloudy,Potholed,Two-Wheeler,Serious,Station Road
+815,2025-01-29,04:22,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+816,2025-10-16,20:04,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Flyover
+817,2025-06-02,20:27,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+818,2025-04-27,15:48,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Market Area
+819,2025-11-27,17:37,Mumbai,Rainy,Wet,Car,Minor,Market Area
+820,2025-09-29,08:53,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Bus Station
+821,2025-02-19,01:07,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Bus Station
+822,2025-02-23,17:00,Hyderabad,Cloudy,Potholed,Two-Wheeler,Minor,Bus Station
+823,2025-01-01,09:32,Hyderabad,Foggy,Dry,Car,Serious,Ring Road
+824,2025-07-24,17:10,Hyderabad,Rainy,Wet,Truck,Minor,Ring Road
+825,2025-05-10,20:35,Delhi,Cloudy,Potholed,Two-Wheeler,Serious,Ring Road
+826,2025-05-17,00:54,Mumbai,Cloudy,Dry,Two-Wheeler,Minor,Market Area
+827,2025-07-05,17:20,Delhi,Clear,Potholed,Car,Serious,School Zone
+828,2025-07-16,08:32,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Western Highway
+829,2025-01-01,20:40,Hyderabad,Rainy,Wet,Truck,Minor,Ring Road
+830,2025-02-09,08:09,Bengaluru,Clear,Dry,Auto,Minor,Tech Park Junction
+831,2025-10-16,17:53,Hyderabad,Clear,Dry,Car,Minor,Ring Road
+832,2025-12-15,15:12,Hyderabad,Clear,Dry,Auto,Minor,Tech Park Junction
+833,2025-11-02,10:48,Delhi,Rainy,Potholed,Two-Wheeler,Minor,Ring Road
+834,2025-11-27,18:39,Hyderabad,Foggy,Under Construction,Two-Wheeler,Minor,Tech Park Junction
+835,2025-06-19,18:08,Hyderabad,Rainy,Wet,Two-Wheeler,Minor,Market Area
+836,2025-10-29,16:43,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+837,2025-11-19,19:11,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+838,2025-11-22,23:35,Hyderabad,Clear,Potholed,Car,Serious,Bus Station
+839,2025-02-24,10:57,Mumbai,Clear,Dry,Car,Minor,Station Road
+840,2025-02-23,14:57,Delhi,Cloudy,Potholed,Two-Wheeler,Minor,Central Circle
+841,2025-05-27,00:52,Hyderabad,Cloudy,Dry,Car,Serious,Ring Road
+842,2025-07-03,19:29,Hyderabad,Cloudy,Dry,Two-Wheeler,Minor,Bus Station
+843,2025-12-16,14:33,Delhi,Cloudy,Dry,Two-Wheeler,Minor,Flyover
+844,2025-04-27,10:18,Delhi,Cloudy,Dry,Two-Wheeler,Minor,Flyover
+845,2025-10-31,03:55,Bengaluru,Clear,Dry,Car,Minor,Outer Ring Road
+846,2025-11-20,20:28,Mumbai,Clear,Under Construction,Car,Minor,Market Area
+847,2025-12-19,10:46,Hyderabad,Clear,Dry,Bus,Minor,Ring Road
+848,2025-03-11,18:21,Mumbai,Clear,Dry,Two-Wheeler,Minor,Sea Link Exit
+849,2025-03-30,05:44,Delhi,Clear,Dry,Car,Serious,Central Circle
+850,2025-03-22,22:13,Hyderabad,Clear,Dry,Auto,Fatal,Market Area
+851,2025-09-26,06:44,Delhi,Cloudy,Dry,Two-Wheeler,Minor,School Zone
+852,2025-09-08,07:02,Hyderabad,Clear,Under Construction,Two-Wheeler,Minor,Bus Station
+853,2025-05-29,20:06,Bengaluru,Cloudy,Under Construction,Two-Wheeler,Minor,Outer Ring Road
+854,2025-02-02,20:21,Bengaluru,Rainy,Wet,Two-Wheeler,Serious,Outer Ring Road
+855,2025-07-10,07:28,Mumbai,Rainy,Wet,Car,Serious,Market Area
+856,2025-09-25,12:42,Bengaluru,Rainy,Wet,Two-Wheeler,Serious,Flyover
+857,2025-06-23,18:21,Bengaluru,Clear,Potholed,Car,Minor,Bus Station
+858,2025-04-08,20:01,Hyderabad,Rainy,Wet,Auto,Minor,Ring Road
+859,2025-08-05,10:19,Mumbai,Clear,Dry,Two-Wheeler,Serious,Western Highway
+860,2025-08-30,14:26,Delhi,Cloudy,Under Construction,Two-Wheeler,Minor,School Zone
+861,2025-08-04,18:32,Hyderabad,Clear,Potholed,Truck,Fatal,Tech Park Junction
+862,2025-11-15,18:38,Mumbai,Clear,Dry,Car,Minor,Sea Link Exit
+863,2025-04-25,19:14,Mumbai,Rainy,Wet,Truck,Minor,Sea Link Exit
+864,2025-08-11,16:36,Bengaluru,Rainy,Wet,Two-Wheeler,Minor,Outer Ring Road
+865,2025-11-09,03:37,Mumbai,Clear,Dry,Car,Minor,Station Road
+866,2025-03-19,20:46,Delhi,Rainy,Wet,Auto,Serious,Flyover
+867,2025-04-13,20:31,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+868,2025-01-18,19:48,Hyderabad,Rainy,Wet,Truck,Minor,Tech Park Junction
+869,2025-05-17,03:13,Bengaluru,Clear,Dry,Car,Serious,Bus Station
+870,2025-01-17,07:42,Hyderabad,Clear,Dry,Truck,Serious,Tech Park Junction
+871,2025-09-30,18:02,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+872,2025-02-02,00:06,Mumbai,Clear,Under Construction,Car,Fatal,Sea Link Exit
+873,2025-09-10,23:51,Delhi,Clear,Dry,Two-Wheeler,Serious,Ring Road
+874,2025-07-31,10:28,Mumbai,Clear,Potholed,Auto,Minor,Western Highway
+875,2025-12-27,18:37,Hyderabad,Clear,Dry,Two-Wheeler,Serious,Market Area
+876,2025-05-08,20:36,Mumbai,Clear,Dry,Two-Wheeler,Fatal,Western Highway
+877,2025-05-06,10:41,Hyderabad,Clear,Potholed,Truck,Minor,Bus Station
+878,2025-03-30,09:14,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Bus Station
+879,2025-07-16,17:10,Mumbai,Rainy,Wet,Car,Minor,Western Highway
+880,2025-03-22,16:02,Hyderabad,Cloudy,Dry,Two-Wheeler,Minor,Tech Park Junction
+881,2025-02-11,10:51,Mumbai,Clear,Dry,Car,Minor,Station Road
+882,2025-12-13,17:13,Delhi,Cloudy,Dry,Two-Wheeler,Serious,Flyover
+883,2025-09-05,21:34,Delhi,Clear,Dry,Car,Minor,School Zone
+884,2025-02-13,12:27,Mumbai,Clear,Dry,Car,Minor,Station Road
+885,2025-08-14,07:09,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Western Highway
+886,2025-04-22,10:24,Hyderabad,Rainy,Wet,Two-Wheeler,Minor,Ring Road
+887,2025-03-07,10:04,Bengaluru,Foggy,Dry,Two-Wheeler,Minor,Outer Ring Road
+888,2025-06-22,04:10,Hyderabad,Clear,Dry,Car,Serious,Bus Station
+889,2025-10-15,05:08,Hyderabad,Foggy,Dry,Two-Wheeler,Minor,Market Area
+890,2025-01-01,18:49,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+891,2025-05-10,09:34,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+892,2025-12-03,22:55,Hyderabad,Clear,Dry,Car,Fatal,Bus Station
+893,2025-05-24,08:26,Hyderabad,Cloudy,Dry,Car,Minor,Ring Road
+894,2025-02-06,03:12,Delhi,Clear,Dry,Car,Serious,Flyover
+895,2025-06-06,19:36,Delhi,Foggy,Dry,Truck,Minor,Flyover
+896,2025-09-07,20:55,Delhi,Rainy,Potholed,Car,Serious,Ring Road
+897,2025-12-30,08:31,Delhi,Rainy,Potholed,Truck,Minor,Ring Road
+898,2025-08-18,07:01,Mumbai,Rainy,Wet,Car,Minor,Western Highway
+899,2025-01-19,06:18,Bengaluru,Cloudy,Dry,Two-Wheeler,Minor,Tech Park Junction
+900,2025-10-23,14:55,Delhi,Clear,Dry,Auto,Minor,Flyover
+901,2025-10-12,12:31,Delhi,Clear,Potholed,Bus,Minor,Flyover
+902,2025-08-26,08:57,Delhi,Rainy,Potholed,Car,Minor,Ring Road
+903,2025-11-24,01:30,Mumbai,Clear,Dry,Two-Wheeler,Minor,Station Road
+904,2025-10-08,13:00,Mumbai,Clear,Dry,Two-Wheeler,Fatal,Western Highway
+905,2025-03-26,22:52,Mumbai,Clear,Dry,Car,Minor,Western Highway
+906,2025-06-03,17:45,Hyderabad,Clear,Potholed,Two-Wheeler,Serious,Tech Park Junction
+907,2025-07-05,13:42,Mumbai,Clear,Potholed,Car,Minor,Sea Link Exit
+908,2025-06-28,04:58,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+909,2025-08-22,08:11,Hyderabad,Cloudy,Dry,Car,Minor,Ring Road
+910,2025-09-14,09:54,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Outer Ring Road
+911,2025-02-07,19:13,Delhi,Cloudy,Dry,Two-Wheeler,Minor,Central Circle
+912,2025-07-27,20:58,Delhi,Cloudy,Potholed,Two-Wheeler,Serious,School Zone
+913,2025-01-15,20:11,Mumbai,Clear,Dry,Truck,Minor,Sea Link Exit
+914,2025-07-06,23:33,Delhi,Rainy,Wet,Car,Serious,School Zone
+915,2025-06-04,23:47,Bengaluru,Rainy,Wet,Auto,Minor,Tech Park Junction
+916,2025-03-17,22:04,Delhi,Rainy,Wet,Bus,Minor,Central Circle
+917,2025-12-28,02:04,Delhi,Clear,Potholed,Bus,Serious,Flyover
+918,2025-04-05,05:50,Mumbai,Clear,Dry,Car,Minor,Western Highway
+919,2025-01-21,09:03,Mumbai,Clear,Potholed,Truck,Minor,Station Road
+920,2025-05-11,15:36,Delhi,Rainy,Wet,Auto,Minor,Central Circle
+921,2025-10-04,03:56,Bengaluru,Cloudy,Dry,Bus,Minor,Flyover
+922,2025-01-04,20:36,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Western Highway
+923,2025-06-29,17:28,Mumbai,Rainy,Wet,Car,Minor,Market Area
+924,2025-06-02,15:25,Mumbai,Cloudy,Dry,Two-Wheeler,Minor,Station Road
+925,2025-11-13,06:38,Mumbai,Rainy,Wet,Two-Wheeler,Serious,Station Road
+926,2025-01-02,08:34,Bengaluru,Clear,Dry,Car,Fatal,Outer Ring Road
+927,2025-01-07,05:30,Delhi,Cloudy,Dry,Truck,Minor,Ring Road
+928,2025-07-26,20:09,Mumbai,Clear,Dry,Two-Wheeler,Minor,Market Area
+929,2025-03-07,16:39,Mumbai,Clear,Dry,Two-Wheeler,Serious,Market Area
+930,2025-09-14,18:44,Mumbai,Clear,Potholed,Truck,Minor,Market Area
+931,2025-04-12,09:42,Hyderabad,Cloudy,Under Construction,Two-Wheeler,Minor,Bus Station
+932,2025-07-25,10:04,Mumbai,Clear,Dry,Two-Wheeler,Minor,Sea Link Exit
+933,2025-01-14,10:42,Delhi,Clear,Dry,Bus,Minor,Central Circle
+934,2025-09-11,19:43,Delhi,Clear,Dry,Truck,Fatal,School Zone
+935,2025-07-09,19:11,Hyderabad,Clear,Under Construction,Car,Serious,Ring Road
+936,2025-01-01,07:50,Delhi,Clear,Dry,Car,Fatal,Flyover
+937,2025-04-08,21:31,Delhi,Rainy,Wet,Two-Wheeler,Serious,Central Circle
+938,2025-01-22,04:28,Mumbai,Cloudy,Dry,Two-Wheeler,Serious,Sea Link Exit
+939,2025-01-17,20:43,Delhi,Clear,Potholed,Bus,Serious,Ring Road
+940,2025-09-12,03:30,Delhi,Clear,Dry,Truck,Serious,Ring Road
+941,2025-06-06,08:32,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+942,2025-10-21,20:18,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Market Area
+943,2025-04-05,06:55,Hyderabad,Rainy,Wet,Two-Wheeler,Minor,Market Area
+944,2025-09-19,10:58,Mumbai,Rainy,Potholed,Two-Wheeler,Minor,Western Highway
+945,2025-08-13,11:07,Hyderabad,Rainy,Wet,Two-Wheeler,Minor,Ring Road
+946,2025-08-30,08:43,Mumbai,Clear,Dry,Two-Wheeler,Minor,Station Road
+947,2025-10-30,18:01,Delhi,Rainy,Wet,Bus,Minor,Ring Road
+948,2025-09-16,20:22,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+949,2025-09-30,20:58,Mumbai,Clear,Dry,Car,Minor,Western Highway
+950,2025-09-27,09:10,Bengaluru,Cloudy,Dry,Car,Minor,Outer Ring Road
+951,2025-06-13,14:22,Mumbai,Rainy,Potholed,Truck,Minor,Western Highway
+952,2025-09-22,08:13,Mumbai,Cloudy,Dry,Auto,Fatal,Station Road
+953,2025-11-04,08:43,Delhi,Cloudy,Dry,Two-Wheeler,Minor,Central Circle
+954,2025-09-27,05:27,Hyderabad,Rainy,Wet,Two-Wheeler,Minor,Market Area
+955,2025-08-10,21:35,Hyderabad,Cloudy,Dry,Bus,Minor,Market Area
+956,2025-01-28,20:56,Delhi,Clear,Dry,Two-Wheeler,Serious,Central Circle
+957,2025-06-09,19:31,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+958,2025-01-24,14:44,Mumbai,Clear,Dry,Two-Wheeler,Minor,Station Road
+959,2025-02-07,13:05,Hyderabad,Clear,Dry,Truck,Minor,Ring Road
+960,2025-05-12,14:12,Bengaluru,Clear,Dry,Two-Wheeler,Serious,Bus Station
+961,2025-06-19,15:56,Hyderabad,Clear,Dry,Car,Serious,Market Area
+962,2025-07-12,11:51,Delhi,Rainy,Wet,Car,Minor,Flyover
+963,2025-11-25,04:39,Mumbai,Foggy,Dry,Car,Minor,Station Road
+964,2025-10-06,04:22,Delhi,Rainy,Potholed,Two-Wheeler,Minor,Ring Road
+965,2025-06-04,22:11,Hyderabad,Clear,Dry,Truck,Minor,Ring Road
+966,2025-05-03,13:51,Hyderabad,Rainy,Wet,Bus,Serious,Ring Road
+967,2025-09-18,22:47,Mumbai,Clear,Dry,Car,Fatal,Station Road
+968,2025-04-11,05:14,Delhi,Clear,Dry,Two-Wheeler,Fatal,Flyover
+969,2025-11-19,15:35,Hyderabad,Clear,Dry,Truck,Serious,Tech Park Junction
+970,2025-10-13,07:37,Mumbai,Clear,Dry,Bus,Minor,Station Road
+971,2025-09-07,08:28,Mumbai,Clear,Dry,Two-Wheeler,Fatal,Western Highway
+972,2025-04-02,01:55,Hyderabad,Foggy,Dry,Two-Wheeler,Minor,Bus Station
+973,2025-08-15,04:07,Delhi,Rainy,Wet,Two-Wheeler,Minor,Ring Road
+974,2025-10-27,20:15,Hyderabad,Rainy,Wet,Two-Wheeler,Minor,Ring Road
+975,2025-01-27,09:05,Mumbai,Clear,Dry,Two-Wheeler,Minor,Market Area
+976,2025-03-06,17:41,Hyderabad,Foggy,Dry,Two-Wheeler,Serious,Ring Road
+977,2025-07-08,12:38,Mumbai,Rainy,Potholed,Two-Wheeler,Fatal,Western Highway
+978,2025-05-12,10:59,Mumbai,Clear,Dry,Truck,Serious,Western Highway
+979,2025-09-17,14:32,Mumbai,Rainy,Wet,Truck,Serious,Station Road
+980,2025-05-27,06:09,Mumbai,Clear,Dry,Truck,Minor,Western Highway
+981,2025-12-30,23:27,Bengaluru,Clear,Dry,Car,Minor,Bus Station
+982,2025-04-20,19:05,Mumbai,Clear,Potholed,Car,Serious,Station Road
+983,2025-05-12,18:40,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+984,2025-01-02,12:40,Hyderabad,Clear,Dry,Car,Serious,Ring Road
+985,2025-04-01,05:51,Mumbai,Clear,Potholed,Two-Wheeler,Minor,Sea Link Exit
+986,2025-03-27,21:20,Hyderabad,Clear,Dry,Car,Minor,Ring Road
+987,2025-10-06,09:18,Mumbai,Cloudy,Dry,Auto,Minor,Sea Link Exit
+988,2025-05-04,01:04,Delhi,Clear,Dry,Truck,Serious,Central Circle
+989,2025-03-16,09:24,Bengaluru,Clear,Dry,Two-Wheeler,Serious,Tech Park Junction
+990,2025-04-25,19:28,Delhi,Clear,Dry,Bus,Fatal,Central Circle
+991,2025-07-25,17:45,Delhi,Cloudy,Dry,Two-Wheeler,Minor,Central Circle
+992,2025-10-14,18:45,Hyderabad,Rainy,Wet,Two-Wheeler,Minor,Market Area
+993,2025-12-24,19:08,Hyderabad,Cloudy,Dry,Two-Wheeler,Minor,Tech Park Junction
+994,2025-01-18,07:17,Delhi,Clear,Dry,Two-Wheeler,Minor,School Zone
+995,2025-11-03,21:30,Hyderabad,Clear,Dry,Car,Minor,Tech Park Junction
+996,2025-05-22,11:20,Hyderabad,Rainy,Wet,Two-Wheeler,Minor,Market Area
+997,2025-10-23,17:01,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Outer Ring Road
+998,2025-01-14,00:50,Bengaluru,Foggy,Dry,Auto,Minor,Outer Ring Road
+999,2025-08-17,23:43,Delhi,Cloudy,Potholed,Car,Serious,Ring Road
+1000,2025-12-06,08:31,Mumbai,Clear,Dry,Two-Wheeler,Serious,Sea Link Exit
+1001,2025-01-15,02:19,Bengaluru,Cloudy,Dry,Car,Minor,Flyover
+1002,2025-10-16,12:50,Hyderabad,Rainy,Wet,Car,Minor,Ring Road
+1003,2025-02-11,04:02,Mumbai,Clear,Dry,Car,Serious,Market Area
+1004,2025-12-25,05:26,Mumbai,Clear,Dry,Car,Serious,Sea Link Exit
+1005,2025-09-29,17:48,Bengaluru,Clear,Under Construction,Truck,Serious,Outer Ring Road
+1006,2025-11-29,10:57,Bengaluru,Foggy,Dry,Two-Wheeler,Minor,Flyover
+1007,2025-11-24,21:15,Delhi,Clear,Dry,Car,Minor,Ring Road
+1008,2025-04-26,09:39,Hyderabad,Clear,Under Construction,Two-Wheeler,Serious,Ring Road
+1009,2025-06-01,18:11,Mumbai,Rainy,Wet,Truck,Minor,Western Highway
+1010,2025-09-10,12:06,Hyderabad,Clear,Under Construction,Two-Wheeler,Minor,Market Area
+1011,2025-03-05,17:21,Bengaluru,Clear,Dry,Two-Wheeler,Fatal,Tech Park Junction
+1012,2025-04-22,17:53,Hyderabad,Rainy,Wet,Auto,Minor,Bus Station
+1013,2025-02-06,12:41,Hyderabad,Clear,Under Construction,Car,Serious,Ring Road
+1014,2025-11-21,22:29,Delhi,Clear,Dry,Two-Wheeler,Serious,Ring Road
+1015,2025-04-01,09:16,Mumbai,Clear,Dry,Two-Wheeler,Minor,Station Road
+1016,2025-05-30,06:08,Bengaluru,Clear,Dry,Two-Wheeler,Serious,Tech Park Junction
+1017,2025-06-15,18:16,Hyderabad,Clear,Dry,Auto,Minor,Tech Park Junction
+1018,2025-05-18,20:09,Delhi,Rainy,Wet,Car,Serious,Ring Road
+1019,2025-10-11,01:11,Hyderabad,Cloudy,Dry,Two-Wheeler,Fatal,Bus Station
+1020,2025-11-30,11:41,Hyderabad,Clear,Dry,Car,Serious,Tech Park Junction
+1021,2025-07-29,20:07,Mumbai,Cloudy,Dry,Two-Wheeler,Minor,Western Highway
+1022,2025-11-02,18:02,Hyderabad,Rainy,Wet,Two-Wheeler,Serious,Ring Road
+1023,2025-02-10,23:32,Delhi,Rainy,Wet,Truck,Fatal,Ring Road
+1024,2025-12-19,14:17,Hyderabad,Rainy,Wet,Two-Wheeler,Minor,Bus Station
+1025,2025-02-12,17:27,Hyderabad,Rainy,Wet,Truck,Minor,Tech Park Junction
+1026,2025-01-25,09:08,Delhi,Foggy,Dry,Truck,Minor,Central Circle
+1027,2025-01-09,22:12,Hyderabad,Clear,Dry,Two-Wheeler,Serious,Ring Road
+1028,2025-03-30,10:26,Delhi,Clear,Dry,Bus,Minor,School Zone
+1029,2025-11-02,18:41,Delhi,Clear,Dry,Bus,Minor,Ring Road
+1030,2025-04-20,10:24,Hyderabad,Clear,Dry,Car,Serious,Tech Park Junction
+1031,2025-10-16,16:32,Delhi,Rainy,Wet,Car,Serious,Flyover
+1032,2025-06-04,18:31,Mumbai,Clear,Under Construction,Two-Wheeler,Fatal,Western Highway
+1033,2025-02-07,14:16,Mumbai,Clear,Potholed,Two-Wheeler,Minor,Station Road
+1034,2025-06-22,20:16,Hyderabad,Clear,Dry,Bus,Minor,Ring Road
+1035,2025-03-26,10:25,Bengaluru,Clear,Under Construction,Two-Wheeler,Minor,Tech Park Junction
+1036,2025-04-17,17:01,Delhi,Rainy,Potholed,Two-Wheeler,Minor,School Zone
+1037,2025-07-08,09:41,Mumbai,Rainy,Wet,Car,Serious,Sea Link Exit
+1038,2025-10-16,10:36,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Bus Station
+1039,2025-08-03,11:18,Mumbai,Clear,Dry,Bus,Minor,Station Road
+1040,2025-03-23,04:22,Bengaluru,Clear,Dry,Truck,Minor,Tech Park Junction
+1041,2025-09-19,03:19,Delhi,Clear,Dry,Truck,Minor,Flyover
+1042,2025-09-12,17:39,Bengaluru,Rainy,Wet,Two-Wheeler,Serious,Outer Ring Road
+1043,2025-03-28,17:45,Bengaluru,Rainy,Wet,Car,Serious,Tech Park Junction
+1044,2025-11-07,17:06,Bengaluru,Clear,Under Construction,Truck,Minor,Outer Ring Road
+1045,2025-11-04,00:24,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Market Area
+1046,2025-08-09,09:00,Delhi,Cloudy,Dry,Car,Minor,Flyover
+1047,2025-04-19,07:27,Delhi,Rainy,Wet,Car,Minor,Ring Road
+1048,2025-05-10,19:14,Delhi,Clear,Dry,Two-Wheeler,Serious,School Zone
+1049,2025-06-10,20:20,Mumbai,Clear,Potholed,Two-Wheeler,Minor,Western Highway
+1050,2025-03-10,08:27,Bengaluru,Clear,Dry,Car,Minor,Tech Park Junction
+1051,2025-04-22,17:19,Hyderabad,Cloudy,Dry,Two-Wheeler,Serious,Ring Road
+1052,2025-02-19,04:23,Mumbai,Clear,Dry,Truck,Minor,Sea Link Exit
+1053,2025-02-26,08:45,Mumbai,Clear,Dry,Car,Minor,Western Highway
+1054,2025-09-29,05:48,Hyderabad,Cloudy,Dry,Two-Wheeler,Serious,Market Area
+1055,2025-02-16,08:00,Delhi,Rainy,Potholed,Car,Minor,Ring Road
+1056,2025-06-21,18:22,Hyderabad,Clear,Dry,Car,Minor,Tech Park Junction
+1057,2025-06-06,20:50,Delhi,Clear,Dry,Two-Wheeler,Serious,Flyover
+1058,2025-01-17,07:31,Bengaluru,Clear,Dry,Auto,Serious,Tech Park Junction
+1059,2025-10-31,15:12,Mumbai,Rainy,Wet,Car,Minor,Market Area
+1060,2025-12-26,18:35,Delhi,Clear,Dry,Car,Minor,Ring Road
+1061,2025-08-22,22:08,Hyderabad,Cloudy,Dry,Truck,Minor,Ring Road
+1062,2025-09-03,17:01,Bengaluru,Cloudy,Dry,Car,Minor,Outer Ring Road
+1063,2025-03-26,08:37,Bengaluru,Clear,Dry,Car,Minor,Bus Station
+1064,2025-11-05,17:30,Hyderabad,Rainy,Potholed,Two-Wheeler,Minor,Ring Road
+1065,2025-10-14,09:45,Delhi,Clear,Dry,Two-Wheeler,Minor,Central Circle
+1066,2025-06-09,23:20,Mumbai,Clear,Dry,Car,Fatal,Western Highway
+1067,2025-09-15,10:51,Mumbai,Rainy,Wet,Car,Serious,Station Road
+1068,2025-12-15,18:25,Delhi,Clear,Dry,Bus,Minor,Flyover
+1069,2025-08-09,00:44,Mumbai,Clear,Dry,Car,Serious,Market Area
+1070,2025-03-14,10:06,Delhi,Clear,Dry,Car,Minor,Central Circle
+1071,2025-05-01,20:05,Hyderabad,Clear,Dry,Truck,Serious,Market Area
+1072,2025-03-09,17:46,Mumbai,Clear,Dry,Auto,Minor,Station Road
+1073,2025-05-02,11:50,Bengaluru,Rainy,Wet,Two-Wheeler,Minor,Tech Park Junction
+1074,2025-11-21,21:56,Hyderabad,Foggy,Dry,Auto,Serious,Ring Road
+1075,2025-03-11,20:19,Delhi,Rainy,Wet,Truck,Minor,School Zone
+1076,2025-11-22,09:01,Hyderabad,Foggy,Dry,Two-Wheeler,Minor,Ring Road
+1077,2025-04-15,15:58,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Bus Station
+1078,2025-07-02,13:36,Delhi,Foggy,Dry,Two-Wheeler,Minor,Ring Road
+1079,2025-07-12,17:14,Mumbai,Clear,Dry,Car,Minor,Sea Link Exit
+1080,2025-02-15,09:45,Hyderabad,Clear,Potholed,Car,Minor,Ring Road
+1081,2025-03-09,08:54,Mumbai,Cloudy,Dry,Car,Minor,Market Area
+1082,2025-04-22,20:17,Bengaluru,Clear,Dry,Bus,Minor,Bus Station
+1083,2025-01-22,21:46,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+1084,2025-10-03,20:47,Mumbai,Clear,Dry,Two-Wheeler,Minor,Sea Link Exit
+1085,2025-07-19,23:30,Delhi,Clear,Dry,Truck,Serious,Central Circle
+1086,2025-11-05,18:37,Mumbai,Clear,Potholed,Auto,Serious,Western Highway
+1087,2025-11-12,19:16,Mumbai,Clear,Dry,Bus,Minor,Western Highway
+1088,2025-05-07,19:55,Mumbai,Cloudy,Dry,Two-Wheeler,Minor,Sea Link Exit
+1089,2025-10-26,13:58,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+1090,2025-01-23,12:58,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+1091,2025-06-06,08:44,Bengaluru,Clear,Potholed,Car,Minor,Flyover
+1092,2025-08-31,17:02,Bengaluru,Foggy,Dry,Two-Wheeler,Minor,Tech Park Junction
+1093,2025-06-20,09:21,Bengaluru,Clear,Dry,Auto,Serious,Tech Park Junction
+1094,2025-09-27,08:26,Mumbai,Clear,Dry,Car,Minor,Station Road
+1095,2025-11-10,16:57,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+1096,2025-06-04,10:32,Delhi,Rainy,Wet,Two-Wheeler,Minor,Ring Road
+1097,2025-04-11,07:32,Bengaluru,Foggy,Dry,Two-Wheeler,Minor,Outer Ring Road
+1098,2025-08-01,19:08,Delhi,Rainy,Wet,Car,Serious,Ring Road
+1099,2025-11-13,20:47,Mumbai,Foggy,Dry,Car,Serious,Western Highway
+1100,2025-12-27,06:20,Delhi,Clear,Dry,Two-Wheeler,Minor,Flyover
+1101,2025-10-25,00:05,Delhi,Clear,Dry,Truck,Serious,Central Circle
+1102,2025-03-31,09:59,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Bus Station
+1103,2025-03-16,19:11,Delhi,Clear,Potholed,Two-Wheeler,Minor,Central Circle
+1104,2025-07-29,20:00,Mumbai,Clear,Dry,Auto,Serious,Station Road
+1105,2025-05-27,05:04,Mumbai,Clear,Dry,Two-Wheeler,Serious,Western Highway
+1106,2025-08-12,19:27,Mumbai,Clear,Under Construction,Two-Wheeler,Minor,Sea Link Exit
+1107,2025-12-04,04:06,Mumbai,Rainy,Wet,Car,Fatal,Western Highway
+1108,2025-07-20,10:50,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+1109,2025-05-10,23:30,Mumbai,Rainy,Wet,Two-Wheeler,Serious,Sea Link Exit
+1110,2025-11-14,07:19,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Sea Link Exit
+1111,2025-06-10,05:00,Mumbai,Clear,Dry,Two-Wheeler,Minor,Station Road
+1112,2025-08-09,10:28,Delhi,Clear,Potholed,Car,Minor,Ring Road
+1113,2025-02-19,17:09,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Western Highway
+1114,2025-07-05,21:58,Hyderabad,Rainy,Wet,Bus,Minor,Market Area
+1115,2025-06-05,23:17,Bengaluru,Clear,Dry,Truck,Serious,Bus Station
+1116,2025-02-14,02:28,Mumbai,Clear,Dry,Two-Wheeler,Minor,Station Road
+1117,2025-03-19,05:01,Mumbai,Rainy,Wet,Two-Wheeler,Serious,Western Highway
+1118,2025-09-14,19:07,Hyderabad,Rainy,Wet,Two-Wheeler,Serious,Ring Road
+1119,2025-03-07,08:12,Delhi,Clear,Dry,Two-Wheeler,Serious,Central Circle
+1120,2025-02-18,20:03,Delhi,Clear,Dry,Two-Wheeler,Serious,Flyover
+1121,2025-01-22,17:43,Bengaluru,Cloudy,Dry,Bus,Serious,Tech Park Junction
+1122,2025-01-10,04:56,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+1123,2025-06-08,19:59,Bengaluru,Cloudy,Dry,Car,Minor,Tech Park Junction
+1124,2025-06-28,06:15,Delhi,Clear,Dry,Car,Fatal,Ring Road
+1125,2025-08-16,10:47,Mumbai,Clear,Dry,Truck,Minor,Station Road
+1126,2025-07-28,15:30,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+1127,2025-07-15,13:02,Mumbai,Clear,Dry,Two-Wheeler,Fatal,Station Road
+1128,2025-12-31,18:05,Bengaluru,Cloudy,Dry,Auto,Minor,Bus Station
+1129,2025-04-02,17:32,Mumbai,Clear,Dry,Two-Wheeler,Minor,Market Area
+1130,2025-09-17,23:25,Mumbai,Cloudy,Dry,Car,Minor,Market Area
+1131,2025-01-30,23:00,Delhi,Clear,Dry,Car,Minor,Ring Road
+1132,2025-11-06,14:55,Bengaluru,Cloudy,Dry,Car,Minor,Tech Park Junction
+1133,2025-05-13,03:43,Delhi,Cloudy,Dry,Two-Wheeler,Minor,Ring Road
+1134,2025-05-07,18:30,Delhi,Rainy,Wet,Two-Wheeler,Serious,Flyover
+1135,2025-02-19,23:59,Hyderabad,Clear,Potholed,Car,Minor,Ring Road
+1136,2025-07-05,09:58,Bengaluru,Rainy,Potholed,Car,Minor,Tech Park Junction
+1137,2025-05-26,12:58,Mumbai,Clear,Dry,Bus,Serious,Western Highway
+1138,2025-12-22,11:15,Hyderabad,Cloudy,Dry,Car,Serious,Ring Road
+1139,2025-03-06,01:52,Bengaluru,Clear,Dry,Auto,Minor,Bus Station
+1140,2025-06-02,18:30,Hyderabad,Clear,Under Construction,Auto,Minor,Tech Park Junction
+1141,2025-11-25,09:43,Hyderabad,Clear,Dry,Bus,Minor,Market Area
+1142,2025-10-22,19:51,Delhi,Rainy,Wet,Two-Wheeler,Serious,School Zone
+1143,2025-10-07,19:09,Mumbai,Cloudy,Dry,Two-Wheeler,Minor,Western Highway
+1144,2025-07-11,19:26,Hyderabad,Clear,Dry,Car,Minor,Ring Road
+1145,2025-11-15,10:07,Delhi,Rainy,Wet,Car,Serious,Ring Road
+1146,2025-03-23,09:16,Delhi,Cloudy,Dry,Two-Wheeler,Minor,Flyover
+1147,2025-10-23,18:24,Delhi,Clear,Dry,Car,Minor,Central Circle
+1148,2025-07-31,19:51,Hyderabad,Clear,Dry,Two-Wheeler,Serious,Ring Road
+1149,2025-05-08,13:51,Delhi,Rainy,Potholed,Two-Wheeler,Serious,School Zone
+1150,2025-03-21,20:23,Delhi,Rainy,Wet,Truck,Minor,Ring Road
+1151,2025-07-10,05:19,Hyderabad,Clear,Dry,Car,Serious,Ring Road
+1152,2025-01-02,20:31,Hyderabad,Foggy,Dry,Car,Serious,Market Area
+1153,2025-09-18,03:54,Hyderabad,Clear,Dry,Car,Minor,Bus Station
+1154,2025-03-28,05:58,Mumbai,Cloudy,Potholed,Car,Minor,Sea Link Exit
+1155,2025-05-23,14:13,Hyderabad,Cloudy,Dry,Two-Wheeler,Serious,Bus Station
+1156,2025-03-12,02:11,Delhi,Foggy,Dry,Car,Serious,Ring Road
+1157,2025-06-19,01:42,Bengaluru,Clear,Potholed,Two-Wheeler,Minor,Outer Ring Road
+1158,2025-05-16,00:18,Hyderabad,Clear,Dry,Car,Minor,Tech Park Junction
+1159,2025-03-10,11:11,Delhi,Clear,Dry,Two-Wheeler,Serious,Central Circle
+1160,2025-11-21,19:01,Hyderabad,Clear,Dry,Auto,Minor,Ring Road
+1161,2025-10-05,01:24,Hyderabad,Rainy,Wet,Bus,Minor,Bus Station
+1162,2025-05-22,17:23,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+1163,2025-01-22,19:33,Mumbai,Clear,Dry,Two-Wheeler,Minor,Station Road
+1164,2025-11-05,06:12,Bengaluru,Clear,Under Construction,Two-Wheeler,Fatal,Flyover
+1165,2025-09-12,05:42,Mumbai,Clear,Dry,Bus,Serious,Market Area
+1166,2025-07-22,20:40,Hyderabad,Clear,Potholed,Car,Minor,Bus Station
+1167,2025-08-09,19:27,Mumbai,Rainy,Wet,Car,Minor,Market Area
+1168,2025-01-03,15:10,Hyderabad,Foggy,Dry,Truck,Serious,Ring Road
+1169,2025-06-22,19:30,Bengaluru,Clear,Under Construction,Car,Minor,Flyover
+1170,2025-03-10,03:40,Delhi,Cloudy,Dry,Car,Fatal,Central Circle
+1171,2025-08-26,10:22,Mumbai,Cloudy,Dry,Car,Minor,Sea Link Exit
+1172,2025-12-06,18:15,Mumbai,Clear,Dry,Car,Minor,Western Highway
+1173,2025-07-13,08:30,Delhi,Rainy,Wet,Car,Minor,Flyover
+1174,2025-08-09,18:21,Delhi,Clear,Potholed,Bus,Minor,Central Circle
+1175,2025-09-01,13:24,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+1176,2025-12-06,18:20,Hyderabad,Clear,Dry,Two-Wheeler,Serious,Ring Road
+1177,2025-01-14,12:18,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+1178,2025-04-24,10:43,Mumbai,Cloudy,Dry,Auto,Minor,Station Road
+1179,2025-04-08,08:27,Mumbai,Cloudy,Dry,Car,Minor,Western Highway
+1180,2025-09-19,07:27,Hyderabad,Foggy,Dry,Two-Wheeler,Serious,Tech Park Junction
+1181,2025-06-13,18:39,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Western Highway
+1182,2025-10-09,04:21,Mumbai,Rainy,Wet,Car,Minor,Station Road
+1183,2025-06-22,03:06,Hyderabad,Cloudy,Dry,Truck,Serious,Ring Road
+1184,2025-12-23,06:51,Bengaluru,Clear,Dry,Auto,Minor,Tech Park Junction
+1185,2025-10-07,06:03,Delhi,Clear,Dry,Truck,Serious,Central Circle
+1186,2025-01-07,19:34,Mumbai,Rainy,Wet,Truck,Minor,Western Highway
+1187,2025-12-27,10:15,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+1188,2025-12-14,23:12,Mumbai,Clear,Dry,Two-Wheeler,Serious,Western Highway
+1189,2025-01-16,05:02,Bengaluru,Clear,Dry,Car,Minor,Tech Park Junction
+1190,2025-05-23,17:54,Delhi,Rainy,Wet,Car,Minor,Central Circle
+1191,2025-12-21,11:25,Mumbai,Clear,Potholed,Two-Wheeler,Minor,Western Highway
+1192,2025-11-02,10:20,Bengaluru,Clear,Dry,Bus,Serious,Tech Park Junction
+1193,2025-06-20,20:44,Bengaluru,Clear,Dry,Two-Wheeler,Serious,Bus Station
+1194,2025-07-18,23:02,Delhi,Clear,Under Construction,Two-Wheeler,Minor,Central Circle
+1195,2025-01-11,20:33,Hyderabad,Cloudy,Dry,Two-Wheeler,Serious,Market Area
+1196,2025-07-26,07:29,Hyderabad,Clear,Potholed,Truck,Minor,Ring Road
+1197,2025-09-01,08:33,Delhi,Rainy,Wet,Bus,Minor,School Zone
+1198,2025-05-12,17:07,Mumbai,Rainy,Wet,Car,Minor,Station Road
+1199,2025-04-22,09:57,Delhi,Clear,Dry,Truck,Minor,Ring Road
+1200,2025-10-30,18:14,Delhi,Foggy,Dry,Truck,Minor,School Zone
+1201,2025-06-13,16:40,Mumbai,Rainy,Wet,Two-Wheeler,Serious,Sea Link Exit
+1202,2025-04-07,15:44,Mumbai,Rainy,Wet,Bus,Minor,Station Road
+1203,2025-05-17,19:20,Mumbai,Clear,Dry,Two-Wheeler,Serious,Market Area
+1204,2025-06-29,18:07,Mumbai,Clear,Under Construction,Car,Minor,Western Highway
+1205,2025-04-05,00:17,Delhi,Cloudy,Dry,Two-Wheeler,Minor,Flyover
+1206,2025-07-24,01:48,Delhi,Foggy,Dry,Car,Minor,Flyover
+1207,2025-11-11,17:54,Mumbai,Cloudy,Potholed,Car,Minor,Western Highway
+1208,2025-09-29,13:56,Delhi,Cloudy,Dry,Two-Wheeler,Minor,Ring Road
+1209,2025-03-26,08:13,Mumbai,Clear,Dry,Car,Minor,Western Highway
+1210,2025-06-22,10:36,Delhi,Foggy,Dry,Car,Fatal,School Zone
+1211,2025-07-18,19:09,Hyderabad,Clear,Dry,Car,Serious,Ring Road
+1212,2025-09-06,19:42,Delhi,Foggy,Dry,Two-Wheeler,Minor,Ring Road
+1213,2025-10-04,15:24,Delhi,Clear,Dry,Two-Wheeler,Minor,Flyover
+1214,2025-06-27,10:42,Mumbai,Clear,Dry,Two-Wheeler,Minor,Sea Link Exit
+1215,2025-04-25,08:41,Delhi,Rainy,Wet,Truck,Fatal,Ring Road
+1216,2025-08-29,14:59,Bengaluru,Foggy,Dry,Truck,Minor,Bus Station
+1217,2025-02-15,09:29,Hyderabad,Rainy,Wet,Two-Wheeler,Minor,Market Area
+1218,2025-09-04,16:20,Delhi,Clear,Dry,Car,Minor,Flyover
+1219,2025-11-24,18:31,Bengaluru,Clear,Dry,Car,Minor,Tech Park Junction
+1220,2025-09-16,02:09,Bengaluru,Cloudy,Dry,Auto,Minor,Tech Park Junction
+1221,2025-06-08,00:06,Mumbai,Clear,Dry,Two-Wheeler,Serious,Station Road
+1222,2025-10-28,07:31,Delhi,Clear,Dry,Car,Minor,Ring Road
+1223,2025-07-14,20:49,Bengaluru,Rainy,Wet,Car,Minor,Outer Ring Road
+1224,2025-07-17,17:31,Delhi,Clear,Potholed,Two-Wheeler,Minor,Ring Road
+1225,2025-11-08,06:46,Hyderabad,Rainy,Wet,Two-Wheeler,Minor,Tech Park Junction
+1226,2025-03-12,20:10,Hyderabad,Clear,Dry,Two-Wheeler,Fatal,Bus Station
+1227,2025-10-12,12:26,Delhi,Foggy,Dry,Car,Minor,Flyover
+1228,2025-09-06,12:36,Mumbai,Cloudy,Dry,Car,Serious,Market Area
+1229,2025-07-13,21:20,Hyderabad,Cloudy,Potholed,Car,Minor,Bus Station
+1230,2025-01-29,02:00,Mumbai,Rainy,Potholed,Two-Wheeler,Serious,Station Road
+1231,2025-10-07,07:04,Delhi,Clear,Potholed,Truck,Fatal,Ring Road
+1232,2025-03-21,16:55,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Market Area
+1233,2025-11-23,07:36,Bengaluru,Foggy,Dry,Auto,Fatal,Flyover
+1234,2025-10-17,18:15,Delhi,Rainy,Wet,Two-Wheeler,Minor,School Zone
+1235,2025-05-13,07:15,Bengaluru,Rainy,Wet,Truck,Serious,Bus Station
+1236,2025-06-08,03:02,Bengaluru,Rainy,Wet,Auto,Minor,Tech Park Junction
+1237,2025-01-10,07:56,Mumbai,Rainy,Wet,Truck,Minor,Market Area
+1238,2025-07-01,10:06,Delhi,Rainy,Wet,Truck,Minor,School Zone
+1239,2025-01-22,06:45,Hyderabad,Clear,Potholed,Two-Wheeler,Fatal,Tech Park Junction
+1240,2025-12-27,04:14,Bengaluru,Clear,Dry,Car,Fatal,Flyover
+1241,2025-08-22,20:20,Mumbai,Rainy,Wet,Car,Minor,Station Road
+1242,2025-03-27,09:16,Delhi,Clear,Potholed,Car,Serious,School Zone
+1243,2025-10-21,10:49,Bengaluru,Cloudy,Dry,Auto,Serious,Tech Park Junction
+1244,2025-01-08,02:01,Hyderabad,Rainy,Wet,Two-Wheeler,Serious,Bus Station
+1245,2025-07-20,10:21,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+1246,2025-02-10,08:16,Hyderabad,Foggy,Dry,Auto,Minor,Ring Road
+1247,2025-01-20,17:16,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Western Highway
+1248,2025-03-31,07:11,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Station Road
+1249,2025-04-18,20:54,Mumbai,Clear,Dry,Two-Wheeler,Fatal,Western Highway
+1250,2025-09-22,21:22,Delhi,Cloudy,Dry,Bus,Minor,School Zone
+1251,2025-11-22,03:25,Bengaluru,Clear,Dry,Truck,Serious,Outer Ring Road
+1252,2025-10-11,03:23,Mumbai,Rainy,Wet,Two-Wheeler,Serious,Market Area
+1253,2025-09-28,04:58,Delhi,Clear,Dry,Car,Serious,Ring Road
+1254,2025-07-26,17:20,Bengaluru,Rainy,Wet,Car,Minor,Tech Park Junction
+1255,2025-05-16,04:20,Delhi,Rainy,Wet,Car,Serious,Flyover
+1256,2025-04-04,20:19,Hyderabad,Rainy,Wet,Car,Minor,Tech Park Junction
+1257,2025-12-12,19:19,Bengaluru,Clear,Dry,Auto,Minor,Outer Ring Road
+1258,2025-07-10,19:05,Hyderabad,Foggy,Dry,Two-Wheeler,Minor,Tech Park Junction
+1259,2025-07-25,14:36,Delhi,Rainy,Wet,Two-Wheeler,Serious,Flyover
+1260,2025-01-06,23:01,Delhi,Clear,Dry,Car,Minor,Central Circle
+1261,2025-06-17,01:13,Delhi,Cloudy,Dry,Car,Serious,School Zone
+1262,2025-09-06,10:12,Hyderabad,Rainy,Wet,Car,Minor,Tech Park Junction
+1263,2025-06-30,09:17,Hyderabad,Cloudy,Dry,Two-Wheeler,Minor,Tech Park Junction
+1264,2025-08-13,22:45,Delhi,Cloudy,Dry,Two-Wheeler,Serious,Ring Road
+1265,2025-10-23,16:35,Hyderabad,Cloudy,Dry,Auto,Minor,Ring Road
+1266,2025-01-08,19:59,Mumbai,Rainy,Wet,Two-Wheeler,Serious,Western Highway
+1267,2025-11-27,06:21,Delhi,Rainy,Wet,Car,Serious,Flyover
+1268,2025-10-26,23:55,Delhi,Clear,Dry,Bus,Minor,Flyover
+1269,2025-06-03,13:02,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+1270,2025-10-06,13:30,Mumbai,Rainy,Wet,Two-Wheeler,Minor,Station Road
+1271,2025-01-25,22:47,Bengaluru,Clear,Potholed,Two-Wheeler,Fatal,Tech Park Junction
+1272,2025-04-23,10:31,Mumbai,Cloudy,Potholed,Car,Minor,Western Highway
+1273,2025-02-09,10:55,Hyderabad,Clear,Potholed,Two-Wheeler,Minor,Bus Station
+1274,2025-08-20,16:18,Hyderabad,Clear,Dry,Car,Minor,Market Area
+1275,2025-11-09,04:01,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+1276,2025-08-08,09:46,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Outer Ring Road
+1277,2025-09-17,07:04,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+1278,2025-02-22,03:45,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+1279,2025-12-07,20:44,Mumbai,Foggy,Dry,Two-Wheeler,Serious,Market Area
+1280,2025-03-12,17:50,Hyderabad,Clear,Dry,Auto,Minor,Market Area
+1281,2025-07-12,10:28,Mumbai,Clear,Dry,Two-Wheeler,Minor,Station Road
+1282,2025-09-07,10:53,Bengaluru,Clear,Potholed,Car,Minor,Tech Park Junction
+1283,2025-11-09,11:10,Delhi,Clear,Dry,Car,Fatal,Central Circle
+1284,2025-12-07,17:26,Hyderabad,Clear,Dry,Car,Minor,Ring Road
+1285,2025-08-07,21:07,Mumbai,Rainy,Wet,Car,Serious,Western Highway
+1286,2025-07-30,21:46,Hyderabad,Foggy,Dry,Two-Wheeler,Minor,Bus Station
+1287,2025-06-02,10:42,Hyderabad,Clear,Potholed,Car,Serious,Market Area
+1288,2025-07-27,09:48,Delhi,Rainy,Wet,Two-Wheeler,Minor,Central Circle
+1289,2025-09-04,11:45,Mumbai,Clear,Potholed,Bus,Serious,Western Highway
+1290,2025-08-25,16:18,Delhi,Clear,Dry,Two-Wheeler,Minor,Flyover
+1291,2025-08-05,12:04,Bengaluru,Cloudy,Dry,Car,Fatal,Tech Park Junction
+1292,2025-06-10,17:55,Hyderabad,Clear,Dry,Car,Fatal,Market Area
+1293,2025-03-13,15:29,Bengaluru,Cloudy,Dry,Car,Minor,Bus Station
+1294,2025-01-20,09:05,Mumbai,Clear,Dry,Two-Wheeler,Minor,Station Road
+1295,2025-06-03,09:55,Mumbai,Clear,Dry,Car,Minor,Market Area
+1296,2025-05-25,10:59,Bengaluru,Clear,Under Construction,Bus,Minor,Tech Park Junction
+1297,2025-08-10,03:26,Hyderabad,Clear,Dry,Car,Serious,Tech Park Junction
+1298,2025-11-25,06:46,Delhi,Cloudy,Potholed,Two-Wheeler,Minor,School Zone
+1299,2025-09-14,18:02,Delhi,Clear,Dry,Two-Wheeler,Minor,Central Circle
+1300,2025-10-21,10:05,Mumbai,Cloudy,Under Construction,Two-Wheeler,Minor,Sea Link Exit
+1301,2025-07-31,07:16,Bengaluru,Cloudy,Dry,Bus,Serious,Tech Park Junction
+1302,2025-12-05,16:39,Hyderabad,Rainy,Wet,Two-Wheeler,Minor,Tech Park Junction
+1303,2025-12-09,19:08,Bengaluru,Clear,Dry,Car,Minor,Flyover
+1304,2025-02-25,08:02,Hyderabad,Clear,Dry,Bus,Minor,Tech Park Junction
+1305,2025-08-22,19:40,Hyderabad,Clear,Potholed,Car,Minor,Bus Station
+1306,2025-07-04,21:46,Mumbai,Foggy,Dry,Car,Minor,Station Road
+1307,2025-12-21,17:44,Bengaluru,Clear,Dry,Car,Minor,Outer Ring Road
+1308,2025-08-02,17:47,Hyderabad,Cloudy,Dry,Car,Minor,Ring Road
+1309,2025-01-06,01:48,Bengaluru,Rainy,Wet,Two-Wheeler,Minor,Bus Station
+1310,2025-03-18,22:36,Hyderabad,Clear,Dry,Truck,Serious,Bus Station
+1311,2025-02-17,10:31,Mumbai,Rainy,Wet,Auto,Minor,Station Road
+1312,2025-03-15,21:51,Mumbai,Clear,Dry,Car,Minor,Western Highway
+1313,2025-02-04,16:20,Hyderabad,Cloudy,Dry,Auto,Minor,Market Area
+1314,2025-10-13,00:05,Bengaluru,Clear,Dry,Auto,Serious,Bus Station
+1315,2025-06-30,01:45,Mumbai,Cloudy,Under Construction,Car,Serious,Market Area
+1316,2025-09-03,18:16,Delhi,Foggy,Dry,Bus,Minor,Ring Road
+1317,2025-12-31,16:58,Delhi,Cloudy,Dry,Car,Minor,Ring Road
+1318,2025-08-25,00:24,Mumbai,Clear,Dry,Two-Wheeler,Serious,Station Road
+1319,2025-06-24,18:51,Delhi,Foggy,Dry,Two-Wheeler,Minor,Ring Road
+1320,2025-04-08,20:02,Bengaluru,Clear,Dry,Car,Minor,Flyover
+1321,2025-10-03,13:39,Delhi,Rainy,Wet,Bus,Minor,Central Circle
+1322,2025-07-04,12:26,Mumbai,Clear,Dry,Two-Wheeler,Minor,Station Road
+1323,2025-10-04,00:27,Delhi,Clear,Dry,Bus,Minor,Ring Road
+1324,2025-01-09,19:15,Delhi,Clear,Dry,Car,Serious,Central Circle
+1325,2025-03-01,09:58,Mumbai,Clear,Under Construction,Car,Minor,Market Area
+1326,2025-02-17,20:23,Delhi,Clear,Dry,Two-Wheeler,Minor,Central Circle
+1327,2025-09-06,10:51,Mumbai,Foggy,Dry,Car,Minor,Western Highway
+1328,2025-07-09,16:25,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+1329,2025-04-26,08:02,Bengaluru,Rainy,Wet,Two-Wheeler,Minor,Flyover
+1330,2025-04-24,05:52,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Flyover
+1331,2025-08-10,19:11,Delhi,Rainy,Wet,Two-Wheeler,Serious,Ring Road
+1332,2025-12-19,13:16,Delhi,Foggy,Dry,Two-Wheeler,Minor,Central Circle
+1333,2025-12-30,15:51,Delhi,Clear,Dry,Car,Minor,Ring Road
+1334,2025-06-22,22:53,Hyderabad,Rainy,Wet,Car,Serious,Market Area
+1335,2025-09-02,22:55,Mumbai,Cloudy,Under Construction,Two-Wheeler,Serious,Western Highway
+1336,2025-01-31,20:25,Mumbai,Foggy,Dry,Truck,Serious,Sea Link Exit
+1337,2025-12-12,06:45,Hyderabad,Clear,Dry,Car,Minor,Bus Station
+1338,2025-01-07,17:19,Bengaluru,Clear,Dry,Auto,Minor,Tech Park Junction
+1339,2025-05-05,20:44,Bengaluru,Foggy,Under Construction,Car,Serious,Outer Ring Road
+1340,2025-09-22,10:30,Mumbai,Clear,Dry,Two-Wheeler,Minor,Western Highway
+1341,2025-12-20,03:03,Mumbai,Foggy,Dry,Auto,Serious,Western Highway
+1342,2025-03-04,19:25,Delhi,Clear,Dry,Truck,Minor,Ring Road
+1343,2025-08-30,13:28,Mumbai,Foggy,Dry,Car,Fatal,Western Highway
+1344,2025-03-10,16:15,Delhi,Clear,Dry,Car,Minor,School Zone
+1345,2025-01-19,23:22,Bengaluru,Clear,Under Construction,Car,Minor,Tech Park Junction
+1346,2025-06-04,17:30,Mumbai,Cloudy,Dry,Car,Minor,Market Area
+1347,2025-07-30,11:02,Hyderabad,Cloudy,Dry,Bus,Minor,Ring Road
+1348,2025-04-07,10:09,Mumbai,Cloudy,Dry,Car,Minor,Station Road
+1349,2025-12-22,10:46,Hyderabad,Cloudy,Potholed,Two-Wheeler,Serious,Market Area
+1350,2025-08-14,04:21,Mumbai,Clear,Potholed,Two-Wheeler,Minor,Market Area
+1351,2025-06-09,19:36,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+1352,2025-06-27,20:33,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+1353,2025-06-19,08:33,Mumbai,Clear,Dry,Two-Wheeler,Minor,Sea Link Exit
+1354,2025-02-10,09:24,Hyderabad,Clear,Dry,Truck,Minor,Tech Park Junction
+1355,2025-08-10,20:28,Delhi,Cloudy,Potholed,Two-Wheeler,Minor,Flyover
+1356,2025-10-14,00:49,Hyderabad,Clear,Dry,Two-Wheeler,Fatal,Ring Road
+1357,2025-06-03,14:57,Bengaluru,Clear,Dry,Two-Wheeler,Minor,Tech Park Junction
+1358,2025-06-05,12:15,Hyderabad,Clear,Dry,Car,Minor,Tech Park Junction
+1359,2025-11-29,18:40,Hyderabad,Clear,Dry,Car,Fatal,Market Area
+1360,2025-08-11,05:58,Hyderabad,Clear,Potholed,Car,Minor,Market Area
+1361,2025-04-19,17:00,Delhi,Rainy,Wet,Auto,Serious,Ring Road
+1362,2025-01-02,10:47,Mumbai,Clear,Dry,Auto,Minor,Western Highway
+1363,2025-10-28,17:29,Mumbai,Rainy,Wet,Truck,Minor,Market Area
+1364,2025-08-17,01:58,Hyderabad,Cloudy,Under Construction,Truck,Minor,Tech Park Junction
+1365,2025-08-17,12:34,Bengaluru,Rainy,Wet,Two-Wheeler,Minor,Tech Park Junction
+1366,2025-04-14,14:50,Hyderabad,Rainy,Potholed,Car,Minor,Bus Station
+1367,2025-03-09,07:09,Mumbai,Clear,Dry,Two-Wheeler,Minor,Station Road
+1368,2025-06-30,05:08,Bengaluru,Clear,Dry,Bus,Minor,Tech Park Junction
+1369,2025-10-04,06:55,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+1370,2025-04-19,09:31,Mumbai,Cloudy,Dry,Two-Wheeler,Serious,Sea Link Exit
+1371,2025-07-12,03:33,Delhi,Rainy,Wet,Two-Wheeler,Minor,Ring Road
+1372,2025-12-30,22:10,Mumbai,Clear,Dry,Car,Serious,Station Road
+1373,2025-03-22,10:13,Hyderabad,Clear,Dry,Car,Serious,Tech Park Junction
+1374,2025-03-26,19:49,Mumbai,Foggy,Dry,Two-Wheeler,Serious,Western Highway
+1375,2025-03-28,23:18,Hyderabad,Rainy,Wet,Car,Serious,Bus Station
+1376,2025-11-30,02:35,Bengaluru,Rainy,Wet,Two-Wheeler,Serious,Tech Park Junction
+1377,2025-07-12,17:18,Delhi,Cloudy,Dry,Truck,Minor,Central Circle
+1378,2025-12-02,20:15,Delhi,Rainy,Wet,Two-Wheeler,Minor,Flyover
+1379,2025-12-12,17:09,Hyderabad,Rainy,Potholed,Two-Wheeler,Serious,Market Area
+1380,2025-06-03,11:55,Delhi,Clear,Under Construction,Car,Minor,Central Circle
+1381,2025-01-21,11:56,Delhi,Clear,Dry,Car,Serious,Central Circle
+1382,2025-04-21,01:06,Hyderabad,Cloudy,Dry,Truck,Fatal,Bus Station
+1383,2025-07-18,15:21,Bengaluru,Rainy,Wet,Car,Minor,Bus Station
+1384,2025-05-20,23:33,Delhi,Clear,Dry,Auto,Minor,Flyover
+1385,2025-01-01,22:22,Delhi,Rainy,Potholed,Two-Wheeler,Serious,Ring Road
+1386,2025-12-28,01:43,Mumbai,Clear,Dry,Two-Wheeler,Minor,Station Road
+1387,2025-04-21,18:15,Hyderabad,Foggy,Dry,Auto,Serious,Market Area
+1388,2025-08-14,09:03,Delhi,Clear,Dry,Two-Wheeler,Serious,Ring Road
+1389,2025-12-12,20:20,Delhi,Foggy,Dry,Truck,Serious,Flyover
+1390,2025-07-18,01:35,Mumbai,Clear,Potholed,Two-Wheeler,Minor,Western Highway
+1391,2025-09-11,21:10,Hyderabad,Clear,Dry,Car,Serious,Ring Road
+1392,2025-01-14,20:48,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+1393,2025-09-12,04:00,Hyderabad,Foggy,Dry,Car,Fatal,Ring Road
+1394,2025-11-06,02:04,Mumbai,Clear,Under Construction,Truck,Minor,Western Highway
+1395,2025-12-02,19:30,Delhi,Clear,Dry,Two-Wheeler,Serious,Central Circle
+1396,2025-01-31,05:30,Hyderabad,Rainy,Potholed,Two-Wheeler,Minor,Market Area
+1397,2025-03-25,15:17,Hyderabad,Clear,Potholed,Two-Wheeler,Minor,Ring Road
+1398,2025-01-18,20:15,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+1399,2025-12-02,16:04,Bengaluru,Clear,Potholed,Two-Wheeler,Minor,Bus Station
+1400,2025-04-11,10:39,Mumbai,Cloudy,Dry,Auto,Minor,Western Highway
+1401,2025-07-13,11:22,Delhi,Clear,Dry,Two-Wheeler,Serious,Central Circle
+1402,2025-06-23,02:07,Bengaluru,Clear,Dry,Car,Serious,Outer Ring Road
+1403,2025-09-09,22:23,Delhi,Clear,Dry,Car,Minor,Central Circle
+1404,2025-11-23,09:56,Mumbai,Clear,Dry,Two-Wheeler,Minor,Market Area
+1405,2025-04-29,06:15,Mumbai,Clear,Dry,Two-Wheeler,Serious,Station Road
+1406,2025-10-16,08:53,Mumbai,Clear,Dry,Car,Serious,Market Area
+1407,2025-04-17,22:15,Delhi,Clear,Dry,Car,Minor,School Zone
+1408,2025-03-14,03:11,Bengaluru,Clear,Dry,Truck,Minor,Tech Park Junction
+1409,2025-02-08,20:15,Delhi,Cloudy,Dry,Two-Wheeler,Serious,Ring Road
+1410,2025-05-16,18:19,Mumbai,Clear,Dry,Car,Minor,Western Highway
+1411,2025-07-24,19:07,Mumbai,Clear,Under Construction,Truck,Minor,Western Highway
+1412,2025-10-12,23:35,Bengaluru,Cloudy,Under Construction,Truck,Serious,Outer Ring Road
+1413,2025-11-06,20:20,Hyderabad,Cloudy,Dry,Auto,Minor,Ring Road
+1414,2025-07-12,21:43,Bengaluru,Rainy,Wet,Two-Wheeler,Serious,Tech Park Junction
+1415,2025-05-30,04:29,Mumbai,Clear,Dry,Auto,Minor,Western Highway
+1416,2025-03-05,19:26,Delhi,Clear,Dry,Truck,Serious,Flyover
+1417,2025-11-30,15:28,Delhi,Clear,Dry,Truck,Fatal,Flyover
+1418,2025-05-25,15:09,Mumbai,Clear,Dry,Car,Fatal,Market Area
+1419,2025-10-07,20:42,Hyderabad,Clear,Dry,Auto,Serious,Ring Road
+1420,2025-08-17,22:06,Bengaluru,Rainy,Wet,Car,Serious,Tech Park Junction
+1421,2025-12-06,18:43,Mumbai,Clear,Dry,Bus,Minor,Market Area
+1422,2025-12-22,13:59,Mumbai,Rainy,Wet,Car,Fatal,Sea Link Exit
+1423,2025-09-15,12:45,Mumbai,Clear,Potholed,Bus,Serious,Station Road
+1424,2025-08-30,10:27,Mumbai,Clear,Dry,Bus,Minor,Station Road
+1425,2025-02-20,10:18,Delhi,Foggy,Dry,Two-Wheeler,Minor,Ring Road
+1426,2025-01-06,10:52,Hyderabad,Cloudy,Dry,Two-Wheeler,Minor,Bus Station
+1427,2025-07-19,03:15,Mumbai,Clear,Dry,Two-Wheeler,Serious,Station Road
+1428,2025-09-15,02:28,Bengaluru,Rainy,Wet,Bus,Serious,Outer Ring Road
+1429,2025-09-30,19:46,Hyderabad,Clear,Dry,Car,Minor,Market Area
+1430,2025-04-02,11:55,Mumbai,Clear,Dry,Truck,Minor,Western Highway
+1431,2025-07-03,21:55,Delhi,Rainy,Wet,Bus,Minor,Ring Road
+1432,2025-11-11,17:05,Bengaluru,Clear,Dry,Car,Minor,Bus Station
+1433,2025-02-04,01:53,Delhi,Clear,Dry,Two-Wheeler,Fatal,Central Circle
+1434,2025-05-21,05:06,Delhi,Clear,Dry,Car,Minor,Ring Road
+1435,2025-12-11,07:35,Hyderabad,Clear,Dry,Truck,Minor,Ring Road
+1436,2025-03-14,23:55,Mumbai,Clear,Potholed,Car,Minor,Market Area
+1437,2025-04-26,07:39,Bengaluru,Clear,Dry,Truck,Serious,Tech Park Junction
+1438,2025-06-20,14:56,Bengaluru,Cloudy,Dry,Auto,Serious,Outer Ring Road
+1439,2025-09-09,21:20,Delhi,Rainy,Potholed,Two-Wheeler,Minor,Central Circle
+1440,2025-04-04,23:18,Mumbai,Clear,Dry,Bus,Minor,Sea Link Exit
+1441,2025-10-17,08:19,Mumbai,Clear,Dry,Car,Minor,Sea Link Exit
+1442,2025-03-28,01:21,Hyderabad,Rainy,Wet,Car,Minor,Bus Station
+1443,2025-05-15,05:40,Bengaluru,Clear,Dry,Two-Wheeler,Serious,Tech Park Junction
+1444,2025-07-29,02:27,Delhi,Clear,Dry,Two-Wheeler,Minor,School Zone
+1445,2025-01-05,07:44,Mumbai,Rainy,Potholed,Two-Wheeler,Minor,Market Area
+1446,2025-10-08,16:24,Mumbai,Clear,Under Construction,Car,Minor,Station Road
+1447,2025-09-02,20:18,Mumbai,Clear,Dry,Two-Wheeler,Minor,Station Road
+1448,2025-11-01,15:11,Hyderabad,Clear,Dry,Car,Minor,Ring Road
+1449,2025-04-11,17:33,Delhi,Clear,Dry,Car,Minor,Central Circle
+1450,2025-05-26,07:53,Delhi,Clear,Dry,Car,Minor,Ring Road
+1451,2025-11-24,19:51,Hyderabad,Cloudy,Dry,Truck,Minor,Ring Road
+1452,2025-01-25,17:15,Delhi,Clear,Dry,Car,Minor,School Zone
+1453,2025-06-29,20:28,Bengaluru,Rainy,Wet,Two-Wheeler,Fatal,Tech Park Junction
+1454,2025-06-26,22:42,Hyderabad,Rainy,Wet,Auto,Minor,Market Area
+1455,2025-06-13,09:36,Mumbai,Clear,Dry,Truck,Minor,Western Highway
+1456,2025-06-08,03:04,Mumbai,Clear,Dry,Car,Minor,Western Highway
+1457,2025-09-30,08:35,Hyderabad,Clear,Dry,Bus,Serious,Ring Road
+1458,2025-03-13,11:02,Mumbai,Rainy,Potholed,Two-Wheeler,Serious,Western Highway
+1459,2025-11-22,22:06,Delhi,Clear,Dry,Bus,Serious,Central Circle
+1460,2025-11-24,10:39,Hyderabad,Rainy,Wet,Two-Wheeler,Minor,Bus Station
+1461,2025-03-07,19:06,Hyderabad,Cloudy,Dry,Car,Serious,Market Area
+1462,2025-12-22,15:20,Bengaluru,Rainy,Wet,Two-Wheeler,Minor,Flyover
+1463,2025-04-06,06:35,Mumbai,Cloudy,Under Construction,Bus,Serious,Sea Link Exit
+1464,2025-01-19,09:39,Delhi,Rainy,Potholed,Two-Wheeler,Serious,Central Circle
+1465,2025-05-26,17:26,Delhi,Cloudy,Dry,Two-Wheeler,Minor,Ring Road
+1466,2025-10-18,18:05,Bengaluru,Foggy,Dry,Two-Wheeler,Minor,Tech Park Junction
+1467,2025-11-05,11:47,Delhi,Rainy,Wet,Bus,Minor,School Zone
+1468,2025-08-24,08:56,Bengaluru,Foggy,Dry,Two-Wheeler,Minor,Outer Ring Road
+1469,2025-10-24,18:53,Delhi,Cloudy,Dry,Car,Serious,Central Circle
+1470,2025-04-06,06:44,Mumbai,Clear,Dry,Two-Wheeler,Minor,Sea Link Exit
+1471,2025-11-17,21:24,Mumbai,Rainy,Wet,Bus,Serious,Western Highway
+1472,2025-08-20,06:52,Mumbai,Clear,Dry,Two-Wheeler,Fatal,Sea Link Exit
+1473,2025-02-18,03:29,Mumbai,Cloudy,Dry,Auto,Minor,Western Highway
+1474,2025-02-16,13:08,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Bus Station
+1475,2025-04-08,14:51,Mumbai,Foggy,Dry,Two-Wheeler,Serious,Western Highway
+1476,2025-01-26,14:19,Mumbai,Foggy,Dry,Two-Wheeler,Serious,Western Highway
+1477,2025-04-14,11:56,Hyderabad,Cloudy,Dry,Two-Wheeler,Minor,Tech Park Junction
+1478,2025-12-29,23:22,Mumbai,Clear,Dry,Car,Minor,Western Highway
+1479,2025-03-29,13:52,Delhi,Rainy,Wet,Two-Wheeler,Minor,School Zone
+1480,2025-08-21,12:32,Delhi,Rainy,Wet,Truck,Serious,Flyover
+1481,2025-12-23,10:28,Delhi,Cloudy,Potholed,Car,Minor,Ring Road
+1482,2025-04-03,02:17,Mumbai,Cloudy,Potholed,Two-Wheeler,Minor,Western Highway
+1483,2025-09-12,17:50,Bengaluru,Rainy,Wet,Car,Fatal,Flyover
+1484,2025-06-14,08:03,Delhi,Rainy,Wet,Two-Wheeler,Minor,Central Circle
+1485,2025-04-15,17:28,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Bus Station
+1486,2025-12-13,01:22,Bengaluru,Cloudy,Dry,Two-Wheeler,Serious,Tech Park Junction
+1487,2025-08-28,23:32,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Bus Station
+1488,2025-06-10,12:15,Delhi,Rainy,Wet,Two-Wheeler,Minor,Central Circle
+1489,2025-10-24,20:39,Delhi,Foggy,Dry,Auto,Serious,Flyover
+1490,2025-11-25,12:23,Mumbai,Clear,Dry,Car,Minor,Western Highway
+1491,2025-10-13,02:11,Delhi,Clear,Dry,Auto,Minor,Ring Road
+1492,2025-11-14,19:11,Mumbai,Clear,Dry,Two-Wheeler,Minor,Market Area
+1493,2025-04-28,17:41,Hyderabad,Cloudy,Dry,Truck,Minor,Bus Station
+1494,2025-05-06,19:15,Hyderabad,Clear,Dry,Two-Wheeler,Minor,Ring Road
+1495,2025-03-26,11:18,Hyderabad,Clear,Dry,Two-Wheeler,Serious,Bus Station
+1496,2025-09-12,17:37,Hyderabad,Rainy,Wet,Truck,Serious,Ring Road
+1497,2025-10-21,20:19,Delhi,Clear,Dry,Two-Wheeler,Minor,Ring Road
+1498,2025-08-30,17:23,Mumbai,Cloudy,Dry,Two-Wheeler,Serious,Western Highway
+1499,2025-08-07,09:14,Mumbai,Clear,Dry,Truck,Serious,Western Highway
+1500,2025-10-09,17:20,Delhi,Clear,Potholed,Car,Minor,Ring Road
